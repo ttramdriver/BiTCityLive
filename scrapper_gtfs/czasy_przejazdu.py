@@ -74,7 +74,7 @@ def generuj():
         if times:
             final_times['GLOBAL'][segment] = round(statistics.median(times))
 
-    with open('czasy_odcinkow.json', 'w', encoding='utf-8') as f:
+    with open('czasy_odcinkow_bydgoszcz.json', 'w', encoding='utf-8') as f:
         json.dump(final_times, f, ensure_ascii=False, separators=(',', ':'))
         
     print("Gotowe! Przenieś plik czasy_odcinkow.json do folderu swojej aplikacji.")

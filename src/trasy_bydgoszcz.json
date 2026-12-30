@@ -1,6 +1,6 @@
 {
-    "10": {
-        "Niepodległości": [
+    "1": {
+        "Las Gdański P+R": [
             {
                 "kod": "B06018",
                 "nazwa": "Wilczak"
@@ -36,6 +36,266 @@
             {
                 "kod": "B02053",
                 "nazwa": "Plac Teatralny"
+            },
+            {
+                "kod": "B03023",
+                "nazwa": "Plac Praw Kobiet"
+            },
+            {
+                "kod": "B03021",
+                "nazwa": "Plac Wolności"
+            },
+            {
+                "kod": "B03019",
+                "nazwa": "Gdańska/Cieszkowskiego"
+            },
+            {
+                "kod": "B03044",
+                "nazwa": "Gdańska/Chodkiewicza"
+            },
+            {
+                "kod": "B01073",
+                "nazwa": "Akademia Muzyczna"
+            },
+            {
+                "kod": "B01043",
+                "nazwa": "Gdańska/Artyleryjska"
+            },
+            {
+                "kod": "B01040",
+                "nazwa": "Gdańska/Powstańców Warszawy"
+            },
+            {
+                "kod": "B01024",
+                "nazwa": "Stadion Zawisza"
+            },
+            {
+                "kod": "B01075",
+                "nazwa": "Las Gdański P+R"
+            }
+        ],
+        "Wilczak": [
+            {
+                "kod": "B01020",
+                "nazwa": "Las Gdański P+R"
+            },
+            {
+                "kod": "B01025",
+                "nazwa": "Stadion Zawisza"
+            },
+            {
+                "kod": "B01039",
+                "nazwa": "Gdańska/Powstańców Warszawy"
+            },
+            {
+                "kod": "B01044",
+                "nazwa": "Gdańska/Artyleryjska"
+            },
+            {
+                "kod": "B01074",
+                "nazwa": "Akademia Muzyczna"
+            },
+            {
+                "kod": "B03043",
+                "nazwa": "Gdańska/Chodkiewicza"
+            },
+            {
+                "kod": "B03020",
+                "nazwa": "Gdańska/Cieszkowskiego"
+            },
+            {
+                "kod": "B03022",
+                "nazwa": "Plac Wolności"
+            },
+            {
+                "kod": "B03024",
+                "nazwa": "Plac Praw Kobiet"
+            },
+            {
+                "kod": "B02055",
+                "nazwa": "Focha/Opera"
+            },
+            {
+                "kod": "B02061",
+                "nazwa": "Garbary"
+            },
+            {
+                "kod": "B06005",
+                "nazwa": "Rondo Grunwaldzkie"
+            },
+            {
+                "kod": "B06007",
+                "nazwa": "Nakielska/Wrocławska"
+            },
+            {
+                "kod": "B06009",
+                "nazwa": "Nakielska/Stawowa"
+            },
+            {
+                "kod": "B06011",
+                "nazwa": "Nakielska/Wrzesińska"
+            },
+            {
+                "kod": "B06015",
+                "nazwa": "Nakielska/Słoneczna"
+            },
+            {
+                "kod": "B06018",
+                "nazwa": "Wilczak"
+            }
+        ]
+    },
+    "10": {
+        "Las Gdański P+R": [
+            {
+                "kod": "B08111",
+                "nazwa": "Niepodległości"
+            },
+            {
+                "kod": "B08107",
+                "nazwa": "Andersa/Wolna"
+            },
+            {
+                "kod": "B08103",
+                "nazwa": "Bajka"
+            },
+            {
+                "kod": "B08100",
+                "nazwa": "Andersa/Kleeberga"
+            },
+            {
+                "kod": "B08098",
+                "nazwa": "Akademicka/Igrzyskowa"
+            },
+            {
+                "kod": "B08096",
+                "nazwa": "Akademicka/Kaliskiego"
+            },
+            {
+                "kod": "B08091",
+                "nazwa": "Przylesie"
+            },
+            {
+                "kod": "B08089",
+                "nazwa": "Akademicka/Romanowskiej"
+            },
+            {
+                "kod": "B08086",
+                "nazwa": "Akademicka/Rejewskiego"
+            },
+            {
+                "kod": "B07058",
+                "nazwa": "Dworzec Wschód"
+            },
+            {
+                "kod": "B04049",
+                "nazwa": "Fordońska/Wyścigowa"
+            },
+            {
+                "kod": "B04039",
+                "nazwa": "Fordońska/Fabryczna"
+            },
+            {
+                "kod": "B04035",
+                "nazwa": "Most Kazimierza Wielkiego"
+            },
+            {
+                "kod": "B04031",
+                "nazwa": "Fordońska/Bałtycka"
+            },
+            {
+                "kod": "B04024",
+                "nazwa": "Rondo Fordońskie"
+            },
+            {
+                "kod": "B04022",
+                "nazwa": "Rondo Fordońskie"
+            },
+            {
+                "kod": "B03041",
+                "nazwa": "Jagiellońska/Łużycka"
+            },
+            {
+                "kod": "B03036",
+                "nazwa": "Dworzec Autobusowy"
+            },
+            {
+                "kod": "B03025",
+                "nazwa": "Rondo Jagiellonów"
+            },
+            {
+                "kod": "B03023",
+                "nazwa": "Plac Praw Kobiet"
+            },
+            {
+                "kod": "B03021",
+                "nazwa": "Plac Wolności"
+            },
+            {
+                "kod": "B03019",
+                "nazwa": "Gdańska/Cieszkowskiego"
+            },
+            {
+                "kod": "B03044",
+                "nazwa": "Gdańska/Chodkiewicza"
+            },
+            {
+                "kod": "B01073",
+                "nazwa": "Akademia Muzyczna"
+            },
+            {
+                "kod": "B01043",
+                "nazwa": "Gdańska/Artyleryjska"
+            },
+            {
+                "kod": "B01040",
+                "nazwa": "Gdańska/Powstańców Warszawy"
+            },
+            {
+                "kod": "B01024",
+                "nazwa": "Stadion Zawisza"
+            },
+            {
+                "kod": "B01075",
+                "nazwa": "Las Gdański P+R"
+            }
+        ],
+        "Niepodległości": [
+            {
+                "kod": "B01023",
+                "nazwa": "Las Gdański P+R"
+            },
+            {
+                "kod": "B01025",
+                "nazwa": "Stadion Zawisza"
+            },
+            {
+                "kod": "B01039",
+                "nazwa": "Gdańska/Powstańców Warszawy"
+            },
+            {
+                "kod": "B01044",
+                "nazwa": "Gdańska/Artyleryjska"
+            },
+            {
+                "kod": "B01074",
+                "nazwa": "Akademia Muzyczna"
+            },
+            {
+                "kod": "B03043",
+                "nazwa": "Gdańska/Chodkiewicza"
+            },
+            {
+                "kod": "B03020",
+                "nazwa": "Gdańska/Cieszkowskiego"
+            },
+            {
+                "kod": "B03022",
+                "nazwa": "Plac Wolności"
+            },
+            {
+                "kod": "B03024",
+                "nazwa": "Plac Praw Kobiet"
             },
             {
                 "kod": "B03026",
@@ -117,253 +377,9 @@
                 "kod": "B08127",
                 "nazwa": "Niepodległości/Pętla/Peron 1"
             }
-        ],
-        "Wilczak": [
-            {
-                "kod": "B08111",
-                "nazwa": "Niepodległości"
-            },
-            {
-                "kod": "B08107",
-                "nazwa": "Andersa/Wolna"
-            },
-            {
-                "kod": "B08103",
-                "nazwa": "Bajka"
-            },
-            {
-                "kod": "B08100",
-                "nazwa": "Andersa/Kleeberga"
-            },
-            {
-                "kod": "B08098",
-                "nazwa": "Akademicka/Igrzyskowa"
-            },
-            {
-                "kod": "B08096",
-                "nazwa": "Akademicka/Kaliskiego"
-            },
-            {
-                "kod": "B08091",
-                "nazwa": "Przylesie"
-            },
-            {
-                "kod": "B08089",
-                "nazwa": "Akademicka/Romanowskiej"
-            },
-            {
-                "kod": "B08086",
-                "nazwa": "Akademicka/Rejewskiego"
-            },
-            {
-                "kod": "B07058",
-                "nazwa": "Dworzec Wschód"
-            },
-            {
-                "kod": "B04049",
-                "nazwa": "Fordońska/Wyścigowa"
-            },
-            {
-                "kod": "B04039",
-                "nazwa": "Fordońska/Fabryczna"
-            },
-            {
-                "kod": "B04035",
-                "nazwa": "Most Kazimierza Wielkiego"
-            },
-            {
-                "kod": "B04031",
-                "nazwa": "Fordońska/Bałtycka"
-            },
-            {
-                "kod": "B04024",
-                "nazwa": "Rondo Fordońskie"
-            },
-            {
-                "kod": "B04022",
-                "nazwa": "Rondo Fordońskie"
-            },
-            {
-                "kod": "B03041",
-                "nazwa": "Jagiellońska/Łużycka"
-            },
-            {
-                "kod": "B03036",
-                "nazwa": "Dworzec Autobusowy"
-            },
-            {
-                "kod": "B03025",
-                "nazwa": "Rondo Jagiellonów"
-            },
-            {
-                "kod": "B02055",
-                "nazwa": "Focha/Opera"
-            },
-            {
-                "kod": "B02061",
-                "nazwa": "Garbary"
-            },
-            {
-                "kod": "B06005",
-                "nazwa": "Rondo Grunwaldzkie"
-            },
-            {
-                "kod": "B06007",
-                "nazwa": "Nakielska/Wrocławska"
-            },
-            {
-                "kod": "B06009",
-                "nazwa": "Nakielska/Stawowa"
-            },
-            {
-                "kod": "B06011",
-                "nazwa": "Nakielska/Wrzesińska"
-            },
-            {
-                "kod": "B06015",
-                "nazwa": "Nakielska/Słoneczna"
-            },
-            {
-                "kod": "B06018",
-                "nazwa": "Wilczak"
-            }
         ]
     },
     "11": {
-        "Bielawy": [
-            {
-                "kod": "B08111",
-                "nazwa": "Niepodległości"
-            },
-            {
-                "kod": "B08107",
-                "nazwa": "Andersa/Wolna"
-            },
-            {
-                "kod": "B08103",
-                "nazwa": "Bajka"
-            },
-            {
-                "kod": "B08100",
-                "nazwa": "Andersa/Kleeberga"
-            },
-            {
-                "kod": "B08098",
-                "nazwa": "Akademicka/Igrzyskowa"
-            },
-            {
-                "kod": "B08096",
-                "nazwa": "Akademicka/Kaliskiego"
-            },
-            {
-                "kod": "B08091",
-                "nazwa": "Przylesie"
-            },
-            {
-                "kod": "B08089",
-                "nazwa": "Akademicka/Romanowskiej"
-            },
-            {
-                "kod": "B08086",
-                "nazwa": "Akademicka/Rejewskiego"
-            },
-            {
-                "kod": "B07058",
-                "nazwa": "Dworzec Wschód"
-            },
-            {
-                "kod": "B04049",
-                "nazwa": "Fordońska/Wyścigowa"
-            },
-            {
-                "kod": "B04039",
-                "nazwa": "Fordońska/Fabryczna"
-            },
-            {
-                "kod": "B04071",
-                "nazwa": "Most Kazimierza Wielkiego"
-            },
-            {
-                "kod": "B12004",
-                "nazwa": "Toruńska/Kazimierza Wielkiego"
-            },
-            {
-                "kod": "B12002",
-                "nazwa": "Toruńska/Filmowa"
-            },
-            {
-                "kod": "B11039",
-                "nazwa": "Perłowa"
-            },
-            {
-                "kod": "B11012",
-                "nazwa": "Szarych Szeregów"
-            },
-            {
-                "kod": "B11084",
-                "nazwa": "Szarych Szeregów"
-            },
-            {
-                "kod": "B10048",
-                "nazwa": "Wyżyny"
-            },
-            {
-                "kod": "B10044",
-                "nazwa": "Wojska Polskiego/Boya-Żeleńskiego"
-            },
-            {
-                "kod": "B10038",
-                "nazwa": "Wojska Polskiego/Ujejskiego"
-            },
-            {
-                "kod": "B10035",
-                "nazwa": "Wzgórze Wolności"
-            },
-            {
-                "kod": "B10017",
-                "nazwa": "Rondo Kujawskie"
-            },
-            {
-                "kod": "B10096",
-                "nazwa": "Zbożowy Rynek"
-            },
-            {
-                "kod": "B03025",
-                "nazwa": "Rondo Jagiellonów"
-            },
-            {
-                "kod": "B03023",
-                "nazwa": "Plac Praw Kobiet"
-            },
-            {
-                "kod": "B03021",
-                "nazwa": "Plac Wolności"
-            },
-            {
-                "kod": "B03019",
-                "nazwa": "Gdańska/Cieszkowskiego"
-            },
-            {
-                "kod": "B03044",
-                "nazwa": "Gdańska/Chodkiewicza"
-            },
-            {
-                "kod": "B03045",
-                "nazwa": "Chodkiewicza/Paderewskiego"
-            },
-            {
-                "kod": "B03047",
-                "nazwa": "UKW"
-            },
-            {
-                "kod": "B03049",
-                "nazwa": "Chodkiewicza/Lelewela"
-            },
-            {
-                "kod": "B03052",
-                "nazwa": "Bielawy/Peron 1"
-            }
-        ],
         "Niepodległości": [
             {
                 "kod": "B03052",
@@ -501,99 +517,75 @@
                 "kod": "B08127",
                 "nazwa": "Niepodległości/Pętla/Peron 1"
             }
-        ]
-    },
-    "2": {
-        "Kapuściska": [
-            {
-                "kod": "B03052",
-                "nazwa": "Bielawy/Peron 1"
-            },
-            {
-                "kod": "B03050",
-                "nazwa": "Chodkiewicza/Lelewela"
-            },
-            {
-                "kod": "B03048",
-                "nazwa": "UKW"
-            },
-            {
-                "kod": "B03046",
-                "nazwa": "Chodkiewicza/Paderewskiego"
-            },
-            {
-                "kod": "B03043",
-                "nazwa": "Gdańska/Chodkiewicza"
-            },
-            {
-                "kod": "B03020",
-                "nazwa": "Gdańska/Cieszkowskiego"
-            },
-            {
-                "kod": "B03022",
-                "nazwa": "Plac Wolności"
-            },
-            {
-                "kod": "B03024",
-                "nazwa": "Plac Praw Kobiet"
-            },
-            {
-                "kod": "B03026",
-                "nazwa": "Rondo Jagiellonów"
-            },
-            {
-                "kod": "B10097",
-                "nazwa": "Zbożowy Rynek"
-            },
-            {
-                "kod": "B10018",
-                "nazwa": "Rondo Kujawskie"
-            },
-            {
-                "kod": "B10034",
-                "nazwa": "Wzgórze Wolności"
-            },
-            {
-                "kod": "B10039",
-                "nazwa": "Wojska Polskiego/Ujejskiego"
-            },
-            {
-                "kod": "B10043",
-                "nazwa": "Wojska Polskiego/Boya-Żeleńskiego"
-            },
-            {
-                "kod": "B10047",
-                "nazwa": "Wyżyny"
-            },
-            {
-                "kod": "B11086",
-                "nazwa": "Szarych Szeregów"
-            },
-            {
-                "kod": "B11029",
-                "nazwa": "Wojska Polskiego/Prezydenta Lecha Kaczyńskiego"
-            },
-            {
-                "kod": "B11033",
-                "nazwa": "Wojska Polskiego/Baczyńskiego"
-            },
-            {
-                "kod": "B11038",
-                "nazwa": "Kapuściska"
-            }
         ],
         "Bielawy": [
             {
-                "kod": "B11038",
-                "nazwa": "Kapuściska"
+                "kod": "B08111",
+                "nazwa": "Niepodległości"
             },
             {
-                "kod": "B11034",
-                "nazwa": "Wojska Polskiego/Baczyńskiego"
+                "kod": "B08107",
+                "nazwa": "Andersa/Wolna"
             },
             {
-                "kod": "B11030",
-                "nazwa": "Wojska Polskiego/Prezydenta Lecha Kaczyńskiego"
+                "kod": "B08103",
+                "nazwa": "Bajka"
+            },
+            {
+                "kod": "B08100",
+                "nazwa": "Andersa/Kleeberga"
+            },
+            {
+                "kod": "B08098",
+                "nazwa": "Akademicka/Igrzyskowa"
+            },
+            {
+                "kod": "B08096",
+                "nazwa": "Akademicka/Kaliskiego"
+            },
+            {
+                "kod": "B08091",
+                "nazwa": "Przylesie"
+            },
+            {
+                "kod": "B08089",
+                "nazwa": "Akademicka/Romanowskiej"
+            },
+            {
+                "kod": "B08086",
+                "nazwa": "Akademicka/Rejewskiego"
+            },
+            {
+                "kod": "B07058",
+                "nazwa": "Dworzec Wschód"
+            },
+            {
+                "kod": "B04049",
+                "nazwa": "Fordońska/Wyścigowa"
+            },
+            {
+                "kod": "B04039",
+                "nazwa": "Fordońska/Fabryczna"
+            },
+            {
+                "kod": "B04071",
+                "nazwa": "Most Kazimierza Wielkiego"
+            },
+            {
+                "kod": "B12004",
+                "nazwa": "Toruńska/Kazimierza Wielkiego"
+            },
+            {
+                "kod": "B12002",
+                "nazwa": "Toruńska/Filmowa"
+            },
+            {
+                "kod": "B11039",
+                "nazwa": "Perłowa"
+            },
+            {
+                "kod": "B11012",
+                "nazwa": "Szarych Szeregów"
             },
             {
                 "kod": "B11084",
@@ -658,6 +650,172 @@
             {
                 "kod": "B03052",
                 "nazwa": "Bielawy/Peron 1"
+            }
+        ]
+    },
+    "2": {
+        "Kapuściska": [
+            {
+                "kod": "B01023",
+                "nazwa": "Las Gdański P+R"
+            },
+            {
+                "kod": "B01025",
+                "nazwa": "Stadion Zawisza"
+            },
+            {
+                "kod": "B01039",
+                "nazwa": "Gdańska/Powstańców Warszawy"
+            },
+            {
+                "kod": "B01044",
+                "nazwa": "Gdańska/Artyleryjska"
+            },
+            {
+                "kod": "B01074",
+                "nazwa": "Akademia Muzyczna"
+            },
+            {
+                "kod": "B03043",
+                "nazwa": "Gdańska/Chodkiewicza"
+            },
+            {
+                "kod": "B03020",
+                "nazwa": "Gdańska/Cieszkowskiego"
+            },
+            {
+                "kod": "B03022",
+                "nazwa": "Plac Wolności"
+            },
+            {
+                "kod": "B03024",
+                "nazwa": "Plac Praw Kobiet"
+            },
+            {
+                "kod": "B03026",
+                "nazwa": "Rondo Jagiellonów"
+            },
+            {
+                "kod": "B10097",
+                "nazwa": "Zbożowy Rynek"
+            },
+            {
+                "kod": "B10018",
+                "nazwa": "Rondo Kujawskie"
+            },
+            {
+                "kod": "B10034",
+                "nazwa": "Wzgórze Wolności"
+            },
+            {
+                "kod": "B10039",
+                "nazwa": "Wojska Polskiego/Ujejskiego"
+            },
+            {
+                "kod": "B10043",
+                "nazwa": "Wojska Polskiego/Boya-Żeleńskiego"
+            },
+            {
+                "kod": "B10047",
+                "nazwa": "Wyżyny"
+            },
+            {
+                "kod": "B11086",
+                "nazwa": "Szarych Szeregów"
+            },
+            {
+                "kod": "B11029",
+                "nazwa": "Wojska Polskiego/Prezydenta Lecha Kaczyńskiego"
+            },
+            {
+                "kod": "B11033",
+                "nazwa": "Wojska Polskiego/Baczyńskiego"
+            },
+            {
+                "kod": "B11038",
+                "nazwa": "Kapuściska"
+            }
+        ],
+        "Las Gdański P+R": [
+            {
+                "kod": "B11038",
+                "nazwa": "Kapuściska"
+            },
+            {
+                "kod": "B11034",
+                "nazwa": "Wojska Polskiego/Baczyńskiego"
+            },
+            {
+                "kod": "B11030",
+                "nazwa": "Wojska Polskiego/Prezydenta Lecha Kaczyńskiego"
+            },
+            {
+                "kod": "B11084",
+                "nazwa": "Szarych Szeregów"
+            },
+            {
+                "kod": "B10048",
+                "nazwa": "Wyżyny"
+            },
+            {
+                "kod": "B10044",
+                "nazwa": "Wojska Polskiego/Boya-Żeleńskiego"
+            },
+            {
+                "kod": "B10038",
+                "nazwa": "Wojska Polskiego/Ujejskiego"
+            },
+            {
+                "kod": "B10035",
+                "nazwa": "Wzgórze Wolności"
+            },
+            {
+                "kod": "B10017",
+                "nazwa": "Rondo Kujawskie"
+            },
+            {
+                "kod": "B10096",
+                "nazwa": "Zbożowy Rynek"
+            },
+            {
+                "kod": "B03025",
+                "nazwa": "Rondo Jagiellonów"
+            },
+            {
+                "kod": "B03023",
+                "nazwa": "Plac Praw Kobiet"
+            },
+            {
+                "kod": "B03021",
+                "nazwa": "Plac Wolności"
+            },
+            {
+                "kod": "B03019",
+                "nazwa": "Gdańska/Cieszkowskiego"
+            },
+            {
+                "kod": "B03044",
+                "nazwa": "Gdańska/Chodkiewicza"
+            },
+            {
+                "kod": "B01073",
+                "nazwa": "Akademia Muzyczna"
+            },
+            {
+                "kod": "B01043",
+                "nazwa": "Gdańska/Artyleryjska"
+            },
+            {
+                "kod": "B01040",
+                "nazwa": "Gdańska/Powstańców Warszawy"
+            },
+            {
+                "kod": "B01024",
+                "nazwa": "Stadion Zawisza"
+            },
+            {
+                "kod": "B01075",
+                "nazwa": "Las Gdański P+R"
             }
         ]
     },
@@ -1352,19 +1510,15 @@
                 "nazwa": "Solskiego/Kossaka"
             },
             {
-                "kod": "B09041",
-                "nazwa": "Skorupki/Czackiego"
-            },
-            {
-                "kod": "B09046",
-                "nazwa": "Skorupki"
+                "kod": "B99198",
+                "nazwa": "Solskiego/Bielicka"
             },
             {
                 "kod": "B09048",
                 "nazwa": "Inowrocławska/Zajezdnia"
             },
             {
-                "kod": "B09050",
+                "kod": "B99197",
                 "nazwa": "Brzozowa/Bielicka"
             },
             {
@@ -1401,7 +1555,7 @@
             },
             {
                 "kod": "B03060",
-                "nazwa": "Jagiellońska/Łużycka"
+                "nazwa": "Jagiellońska / Łużycka"
             },
             {
                 "kod": "B04029",
@@ -1591,7 +1745,7 @@
             },
             {
                 "kod": "B03061",
-                "nazwa": "Jagiellońska/Łużycka"
+                "nazwa": "Jagiellońska / Łużycka"
             },
             {
                 "kod": "B03038",
@@ -1622,12 +1776,8 @@
                 "nazwa": "Inowrocławska/Zajezdnia"
             },
             {
-                "kod": "B09047",
-                "nazwa": "Skorupki"
-            },
-            {
-                "kod": "B09040",
-                "nazwa": "Skorupki/Czackiego"
+                "kod": "B09036",
+                "nazwa": "Solskiego/Bielicka"
             },
             {
                 "kod": "B09034",
@@ -1670,20 +1820,20 @@
                 "nazwa": "Wyzwolenia/Derdowskiego"
             },
             {
-                "kod": "B08006",
+                "kod": "B08069",
                 "nazwa": "Niepodległości"
             },
             {
-                "kod": "B08108",
-                "nazwa": "Andersa/Wolna"
+                "kod": "B08002",
+                "nazwa": "Wyzwolenia/Swobodna"
             },
             {
-                "kod": "B08105",
-                "nazwa": "Kasztelańska/Andersa"
+                "kod": "B07040",
+                "nazwa": "Wyzwolenia/Styki"
             },
             {
-                "kod": "B07066",
-                "nazwa": "Rondo Buxakowskiego"
+                "kod": "B07038",
+                "nazwa": "Fordon/Rynek"
             },
             {
                 "kod": "B07036",
@@ -1758,19 +1908,19 @@
                 "nazwa": "Skłodowskiej Curie/Łęczycka"
             },
             {
-                "kod": "B04019",
-                "nazwa": "Bałtycka/Skłodowskiej Curie"
+                "kod": "B04017",
+                "nazwa": "Skłodowskiej Curie/Bałtycka"
             },
             {
-                "kod": "B04006",
-                "nazwa": "Głowackiego/Bałtycka"
+                "kod": "B04016",
+                "nazwa": "Skłodowskiej Curie/Gajowa"
             },
             {
-                "kod": "B04004",
-                "nazwa": "Głowackiego/Gajowa"
+                "kod": "B04014",
+                "nazwa": "Rondo Skrzetuskie"
             },
             {
-                "kod": "B04001",
+                "kod": "B04002",
                 "nazwa": "Powstańców Wielkopolskich/Wyszyńskiego"
             },
             {
@@ -1782,12 +1932,12 @@
                 "nazwa": "Rondo Wielkopolskie"
             },
             {
-                "kod": "B99165",
-                "nazwa": "Plac Weyssenhoffa"
+                "kod": "B03008",
+                "nazwa": "Paderewskiego"
             },
             {
-                "kod": "B99166",
-                "nazwa": "Rondo Ossolińskich"
+                "kod": "B03058",
+                "nazwa": "3 Maja/Markwarta"
             },
             {
                 "kod": "B03030",
@@ -1928,16 +2078,12 @@
                 "nazwa": "Powstańców Wielkopolskich/Lelewela"
             },
             {
-                "kod": "B04003",
-                "nazwa": "Powstańców Wielkopolskich/Wyszyńskiego"
+                "kod": "B04065",
+                "nazwa": "Wyszyńskiego/Powstańców Wielkopolskich"
             },
             {
-                "kod": "B04005",
-                "nazwa": "Głowackiego/Gajowa"
-            },
-            {
-                "kod": "B04007",
-                "nazwa": "Głowackiego/Bałtycka"
+                "kod": "B04015",
+                "nazwa": "Skłodowskiej Curie/Gajowa"
             },
             {
                 "kod": "B04018",
@@ -2012,16 +2158,16 @@
                 "nazwa": "Fordońska/Wiadukt"
             },
             {
-                "kod": "B07065",
-                "nazwa": "Rondo Buxakowskiego"
+                "kod": "B07037",
+                "nazwa": "Fordon/Rynek"
             },
             {
-                "kod": "B08052",
-                "nazwa": "Andersa/Kasztelańska"
+                "kod": "B07039",
+                "nazwa": "Wyzwolenia/Styki"
             },
             {
-                "kod": "B08109",
-                "nazwa": "Andersa/Wolna"
+                "kod": "B08001",
+                "nazwa": "Wyzwolenia/Swobodna"
             },
             {
                 "kod": "B08005",
@@ -2314,92 +2460,6 @@
                 "nazwa": "Plac Kościeleckich"
             }
         ],
-        "Plac Kościeleckich (z: Rekinowa)": [
-            {
-                "kod": "B05056",
-                "nazwa": "Rekinowa"
-            },
-            {
-                "kod": "B05055",
-                "nazwa": "Kolbego/Wielorybia"
-            },
-            {
-                "kod": "B05053",
-                "nazwa": "Kolbego/Kogucia"
-            },
-            {
-                "kod": "B05086",
-                "nazwa": "Kolbego/Dzięciołowa"
-            },
-            {
-                "kod": "B05080",
-                "nazwa": "Grunwaldzka-Kolbego"
-            },
-            {
-                "kod": "B99191",
-                "nazwa": "Kruszyńska/Podmiejska"
-            },
-            {
-                "kod": "B05075",
-                "nazwa": "Kruszyńska/Sowia"
-            },
-            {
-                "kod": "B05073",
-                "nazwa": "Kruszyńska/Krańcowa"
-            },
-            {
-                "kod": "B05071",
-                "nazwa": "Mińska/Plonowa"
-            },
-            {
-                "kod": "B05069",
-                "nazwa": "Mińska/Studzienna"
-            },
-            {
-                "kod": "B05067",
-                "nazwa": "Dworzec Zachód"
-            },
-            {
-                "kod": "B05043",
-                "nazwa": "Grunwaldzka/Flisacka"
-            },
-            {
-                "kod": "B05093",
-                "nazwa": "Rondo Maczka"
-            },
-            {
-                "kod": "B05041",
-                "nazwa": "Grunwaldzka/Kraszewskiego"
-            },
-            {
-                "kod": "B05039",
-                "nazwa": "Grunwaldzka/Kanałowa"
-            },
-            {
-                "kod": "B06002",
-                "nazwa": "Rondo Grunwaldzkie"
-            },
-            {
-                "kod": "B09002",
-                "nazwa": "Plac Poznański"
-            },
-            {
-                "kod": "B09029",
-                "nazwa": "Nowy Rynek"
-            },
-            {
-                "kod": "B10002",
-                "nazwa": "Zbożowy Rynek"
-            },
-            {
-                "kod": "B03030",
-                "nazwa": "Rondo Jagiellonów"
-            },
-            {
-                "kod": "B10023",
-                "nazwa": "Plac Kościeleckich"
-            }
-        ],
         "Rekinowa": [
             {
                 "kod": "B10023",
@@ -2452,6 +2512,10 @@
             {
                 "kod": "B05074",
                 "nazwa": "Kruszyńska/Sowia"
+            },
+            {
+                "kod": "B99192",
+                "nazwa": "Kruszyńska/Podmiejska"
             },
             {
                 "kod": "B05051",
@@ -2530,6 +2594,18 @@
             {
                 "kod": "B99192",
                 "nazwa": "Kruszyńska/Podmiejska"
+            },
+            {
+                "kod": "B99209",
+                "nazwa": "Ołowiana/Stalowa"
+            },
+            {
+                "kod": "B99204",
+                "nazwa": "Spiżowa/Ołowiana"
+            },
+            {
+                "kod": "B99205",
+                "nazwa": "Srebrna/Spiżowa"
             },
             {
                 "kod": "B05051",
@@ -2872,84 +2948,6 @@
         ]
     },
     "4": {
-        "Bielawy": [
-            {
-                "kod": "B11015",
-                "nazwa": "Glinki"
-            },
-            {
-                "kod": "B11020",
-                "nazwa": "Szpitalna/Solna"
-            },
-            {
-                "kod": "B11018",
-                "nazwa": "Szpitalna/Łomżyńska"
-            },
-            {
-                "kod": "B11087",
-                "nazwa": "Szarych Szeregów"
-            },
-            {
-                "kod": "B11010",
-                "nazwa": "Szarych Szeregów"
-            },
-            {
-                "kod": "B11040",
-                "nazwa": "Perłowa"
-            },
-            {
-                "kod": "B11002",
-                "nazwa": "Rondo Toruńskie"
-            },
-            {
-                "kod": "B04022",
-                "nazwa": "Rondo Fordońskie"
-            },
-            {
-                "kod": "B03041",
-                "nazwa": "Jagiellońska/Łużycka"
-            },
-            {
-                "kod": "B03036",
-                "nazwa": "Dworzec Autobusowy"
-            },
-            {
-                "kod": "B03025",
-                "nazwa": "Rondo Jagiellonów"
-            },
-            {
-                "kod": "B03023",
-                "nazwa": "Plac Praw Kobiet"
-            },
-            {
-                "kod": "B03021",
-                "nazwa": "Plac Wolności"
-            },
-            {
-                "kod": "B03019",
-                "nazwa": "Gdańska/Cieszkowskiego"
-            },
-            {
-                "kod": "B03044",
-                "nazwa": "Gdańska/Chodkiewicza"
-            },
-            {
-                "kod": "B03045",
-                "nazwa": "Chodkiewicza/Paderewskiego"
-            },
-            {
-                "kod": "B03047",
-                "nazwa": "UKW"
-            },
-            {
-                "kod": "B03049",
-                "nazwa": "Chodkiewicza/Lelewela"
-            },
-            {
-                "kod": "B03052",
-                "nazwa": "Bielawy/Peron 1"
-            }
-        ],
         "Glinki": [
             {
                 "kod": "B03052",
@@ -3027,169 +3025,103 @@
                 "kod": "B11015",
                 "nazwa": "Glinki"
             }
+        ],
+        "Bielawy": [
+            {
+                "kod": "B11015",
+                "nazwa": "Glinki"
+            },
+            {
+                "kod": "B11020",
+                "nazwa": "Szpitalna/Solna"
+            },
+            {
+                "kod": "B11018",
+                "nazwa": "Szpitalna/Łomżyńska"
+            },
+            {
+                "kod": "B11087",
+                "nazwa": "Szarych Szeregów"
+            },
+            {
+                "kod": "B11010",
+                "nazwa": "Szarych Szeregów"
+            },
+            {
+                "kod": "B11040",
+                "nazwa": "Perłowa"
+            },
+            {
+                "kod": "B11002",
+                "nazwa": "Rondo Toruńskie"
+            },
+            {
+                "kod": "B04022",
+                "nazwa": "Rondo Fordońskie"
+            },
+            {
+                "kod": "B03041",
+                "nazwa": "Jagiellońska/Łużycka"
+            },
+            {
+                "kod": "B03036",
+                "nazwa": "Dworzec Autobusowy"
+            },
+            {
+                "kod": "B03025",
+                "nazwa": "Rondo Jagiellonów"
+            },
+            {
+                "kod": "B03023",
+                "nazwa": "Plac Praw Kobiet"
+            },
+            {
+                "kod": "B03021",
+                "nazwa": "Plac Wolności"
+            },
+            {
+                "kod": "B03019",
+                "nazwa": "Gdańska/Cieszkowskiego"
+            },
+            {
+                "kod": "B03044",
+                "nazwa": "Gdańska/Chodkiewicza"
+            },
+            {
+                "kod": "B03045",
+                "nazwa": "Chodkiewicza/Paderewskiego"
+            },
+            {
+                "kod": "B03047",
+                "nazwa": "UKW"
+            },
+            {
+                "kod": "B03049",
+                "nazwa": "Chodkiewicza/Lelewela"
+            },
+            {
+                "kod": "B03052",
+                "nazwa": "Bielawy/Peron 1"
+            }
         ]
     },
     "40": {
         "Ostromecko": [
             {
-                "kod": "B08094",
-                "nazwa": "Przylesie"
-            },
-            {
-                "kod": "B08040",
-                "nazwa": "Korfantego/Prejsa"
-            },
-            {
-                "kod": "B08038",
-                "nazwa": "Twardzickiego/Łochowskiego"
-            },
-            {
-                "kod": "B08036",
-                "nazwa": "Twardzickiego/Kleina"
-            },
-            {
-                "kod": "B08164",
-                "nazwa": "Twardzickiego/Bołtucia"
-            },
-            {
-                "kod": "B08034",
-                "nazwa": "Twardzickiego/Thommee"
-            },
-            {
-                "kod": "B08032",
-                "nazwa": "Twardzickiego/Witosa"
-            },
-            {
-                "kod": "B08030",
-                "nazwa": "Twardzickiego/Powalisza"
-            },
-            {
-                "kod": "B08156",
-                "nazwa": "Pelplińska/Targowisko"
-            },
-            {
-                "kod": "B08028",
-                "nazwa": "Pelplińska/Taterników"
-            },
-            {
-                "kod": "B08139",
-                "nazwa": "Orląt Lwowskich/Pelplińska"
-            },
-            {
-                "kod": "B08006",
+                "kod": "B08069",
                 "nazwa": "Niepodległości"
             },
             {
-                "kod": "B08108",
-                "nazwa": "Andersa/Wolna"
+                "kod": "B08002",
+                "nazwa": "Wyzwolenia/Swobodna"
             },
             {
-                "kod": "B08105",
-                "nazwa": "Kasztelańska/Andersa"
+                "kod": "B07040",
+                "nazwa": "Wyzwolenia/Styki"
             },
             {
-                "kod": "B07066",
-                "nazwa": "Rondo Buxakowskiego"
-            },
-            {
-                "kod": "B13020",
-                "nazwa": "Strzyżawa"
-            },
-            {
-                "kod": "B13022",
-                "nazwa": "Ostromecko Wybudowanie"
-            },
-            {
-                "kod": "B13024",
-                "nazwa": "Ostromecko"
-            }
-        ],
-        "Przylesie": [
-            {
-                "kod": "B13023",
-                "nazwa": "Ostromecko Wybudowanie"
-            },
-            {
-                "kod": "B13021",
-                "nazwa": "Strzyżawa"
-            },
-            {
-                "kod": "B07065",
-                "nazwa": "Rondo Buxakowskiego"
-            },
-            {
-                "kod": "B08052",
-                "nazwa": "Andersa/Kasztelańska"
-            },
-            {
-                "kod": "B08109",
-                "nazwa": "Andersa/Wolna"
-            },
-            {
-                "kod": "B08005",
-                "nazwa": "Niepodległości"
-            },
-            {
-                "kod": "B08140",
-                "nazwa": "Orląt Lwowskich/Pelplińska"
-            },
-            {
-                "kod": "B08029",
-                "nazwa": "Pelplińska/Taterników"
-            },
-            {
-                "kod": "B08157",
-                "nazwa": "Pelplińska/Targowisko"
-            },
-            {
-                "kod": "B08031",
-                "nazwa": "Twardzickiego/Powalisza"
-            },
-            {
-                "kod": "B08033",
-                "nazwa": "Twardzickiego/Witosa"
-            },
-            {
-                "kod": "B08035",
-                "nazwa": "Twardzickiego/Thommee"
-            },
-            {
-                "kod": "B08165",
-                "nazwa": "Twardzickiego/Bołtucia"
-            },
-            {
-                "kod": "B08037",
-                "nazwa": "Twardzickiego/Kleina"
-            },
-            {
-                "kod": "B08039",
-                "nazwa": "Twardzickiego/Łochowskiego"
-            },
-            {
-                "kod": "B08041",
-                "nazwa": "Korfantego/Prejsa"
-            },
-            {
-                "kod": "B08094",
-                "nazwa": "Przylesie"
-            }
-        ],
-        "Ostromecko (z: Niepodległości)": [
-            {
-                "kod": "B08006",
-                "nazwa": "Niepodległości"
-            },
-            {
-                "kod": "B08108",
-                "nazwa": "Andersa/Wolna"
-            },
-            {
-                "kod": "B08105",
-                "nazwa": "Kasztelańska/Andersa"
-            },
-            {
-                "kod": "B07066",
-                "nazwa": "Rondo Buxakowskiego"
+                "kod": "B07038",
+                "nazwa": "Fordon/Rynek"
             },
             {
                 "kod": "B13020",
@@ -3214,16 +3146,16 @@
                 "nazwa": "Strzyżawa"
             },
             {
-                "kod": "B07065",
-                "nazwa": "Rondo Buxakowskiego"
+                "kod": "B07037",
+                "nazwa": "Fordon/Rynek"
             },
             {
-                "kod": "B08052",
-                "nazwa": "Andersa/Kasztelańska"
+                "kod": "B07039",
+                "nazwa": "Wyzwolenia/Styki"
             },
             {
-                "kod": "B08109",
-                "nazwa": "Andersa/Wolna"
+                "kod": "B08001",
+                "nazwa": "Wyzwolenia/Swobodna"
             },
             {
                 "kod": "B08005",
@@ -3236,174 +3168,6 @@
         ]
     },
     "41": {
-        "Dobrcz": [
-            {
-                "kod": "B01063",
-                "nazwa": "Dworzec Leśne"
-            },
-            {
-                "kod": "B01032",
-                "nazwa": "Leśne"
-            },
-            {
-                "kod": "B01026",
-                "nazwa": "Modrzewiowa/Gdańska"
-            },
-            {
-                "kod": "B01018",
-                "nazwa": "Las Gdański P+R"
-            },
-            {
-                "kod": "B01068",
-                "nazwa": "Gdańska/Las"
-            },
-            {
-                "kod": "B01070",
-                "nazwa": "Myślęcinek"
-            },
-            {
-                "kod": "B01011",
-                "nazwa": "Gdańska/Jeździecka"
-            },
-            {
-                "kod": "B13054",
-                "nazwa": "Osielsko/Myślęcinek"
-            },
-            {
-                "kod": "B13248",
-                "nazwa": "Osielsko/Dzikiej Gęsi"
-            },
-            {
-                "kod": "B13194",
-                "nazwa": "Osielsko/Kolonijna"
-            },
-            {
-                "kod": "B13196",
-                "nazwa": "Osielsko/Jana Pawła II"
-            },
-            {
-                "kod": "B13250",
-                "nazwa": "Osielsko/Wybudowanie"
-            },
-            {
-                "kod": "B13252",
-                "nazwa": "Żołędowo/Krakowska"
-            },
-            {
-                "kod": "B13254",
-                "nazwa": "Wilcze/Szczecińska"
-            },
-            {
-                "kod": "B13256",
-                "nazwa": "Borówno/Szosa Gdańska"
-            },
-            {
-                "kod": "B13258",
-                "nazwa": "Borówno/Skrzyżowanie"
-            },
-            {
-                "kod": "B13260",
-                "nazwa": "Kusowo/Osiedlowa"
-            },
-            {
-                "kod": "B13262",
-                "nazwa": "Borówno/Lipowa"
-            },
-            {
-                "kod": "B13264",
-                "nazwa": "Borówno/Plaża"
-            },
-            {
-                "kod": "B13266",
-                "nazwa": "Dobrcz/Leśna"
-            },
-            {
-                "kod": "B13268",
-                "nazwa": "Dobrcz/Borówieńska"
-            },
-            {
-                "kod": "B13270",
-                "nazwa": "Dobrcz/Urząd Gminy"
-            }
-        ],
-        "Dworzec Leśne": [
-            {
-                "kod": "B13267",
-                "nazwa": "Dobrcz/Leśna"
-            },
-            {
-                "kod": "B13265",
-                "nazwa": "Borówno/Plaża"
-            },
-            {
-                "kod": "B13263",
-                "nazwa": "Borówno/Lipowa"
-            },
-            {
-                "kod": "B13261",
-                "nazwa": "Kusowo/Osiedlowa"
-            },
-            {
-                "kod": "B13259",
-                "nazwa": "Borówno/Skrzyżowanie"
-            },
-            {
-                "kod": "B13257",
-                "nazwa": "Borówno/Szosa Gdańska"
-            },
-            {
-                "kod": "B13255",
-                "nazwa": "Wilcze/Szczecińska"
-            },
-            {
-                "kod": "B13253",
-                "nazwa": "Żołędowo/Jastrzębia"
-            },
-            {
-                "kod": "B13251",
-                "nazwa": "Osielsko/Wybudowanie"
-            },
-            {
-                "kod": "B13197",
-                "nazwa": "Osielsko/Jana Pawła II"
-            },
-            {
-                "kod": "B13195",
-                "nazwa": "Osielsko/Kolonijna"
-            },
-            {
-                "kod": "B13249",
-                "nazwa": "Osielsko/Dzikiej Gęsi"
-            },
-            {
-                "kod": "B13055",
-                "nazwa": "Osielsko/Myślęcinek"
-            },
-            {
-                "kod": "B01010",
-                "nazwa": "Gdańska/Jeździecka"
-            },
-            {
-                "kod": "B01071",
-                "nazwa": "Myślęcinek"
-            },
-            {
-                "kod": "B01069",
-                "nazwa": "Gdańska/Las"
-            },
-            {
-                "kod": "B01019",
-                "nazwa": "Las Gdański P+R"
-            },
-            {
-                "kod": "B01027",
-                "nazwa": "Modrzewiowa/Gdańska"
-            },
-            {
-                "kod": "B01063",
-                "nazwa": "Dworzec Leśne"
-            }
-        ],
         "Wudzyn": [
             {
                 "kod": "B01063",
@@ -3522,6 +3286,18 @@
                 "nazwa": "Karolewo/Szkoła"
             },
             {
+                "kod": "B13321",
+                "nazwa": "Stronno/Wiśniowa"
+            },
+            {
+                "kod": "B13323",
+                "nazwa": "Stronno/Szkoła"
+            },
+            {
+                "kod": "B13325",
+                "nazwa": "Stronno/Dworcowa"
+            },
+            {
                 "kod": "B13288",
                 "nazwa": "Wudzyn I"
             },
@@ -3534,10 +3310,22 @@
                 "nazwa": "Wudzyn"
             }
         ],
-        "Dworzec Leśne (z: Wudzyn I)": [
+        "Dworzec Leśne": [
             {
                 "kod": "B13289",
                 "nazwa": "Wudzyn I"
+            },
+            {
+                "kod": "B13326",
+                "nazwa": "Stronno/Dworcowa"
+            },
+            {
+                "kod": "B13324",
+                "nazwa": "Stronno/Szkoła"
+            },
+            {
+                "kod": "B13322",
+                "nazwa": "Stronno/Wiśniowa"
             },
             {
                 "kod": "B13320",
@@ -3759,92 +3547,6 @@
     },
     "42": {
         "Błonie": [
-            {
-                "kod": "B09019",
-                "nazwa": "Błonie"
-            },
-            {
-                "kod": "B13027",
-                "nazwa": "Białe Błota/Chlebowa"
-            },
-            {
-                "kod": "B13029",
-                "nazwa": "Białe Błota/Czerska"
-            },
-            {
-                "kod": "B13031",
-                "nazwa": "Białe Błota/Modra"
-            },
-            {
-                "kod": "B13033",
-                "nazwa": "Białe Błota/Kruszyńska"
-            },
-            {
-                "kod": "B13193",
-                "nazwa": "Ciele/Myśliwska"
-            },
-            {
-                "kod": "B13293",
-                "nazwa": "Ciele/Gęsia"
-            },
-            {
-                "kod": "B99918",
-                "nazwa": "Kruszyn Krajeński/Zbożowa"
-            },
-            {
-                "kod": "B13121",
-                "nazwa": "Kruszyn Krajeński/Mroźna"
-            },
-            {
-                "kod": "B13226",
-                "nazwa": "Kruszyn Krajeński/Jarzębinowa"
-            },
-            {
-                "kod": "B13227",
-                "nazwa": "Kruszyn Krajeński/Świerkowa"
-            },
-            {
-                "kod": "B13247",
-                "nazwa": "Kruszyn Krajeński/Ogrodowa"
-            },
-            {
-                "kod": "B13228",
-                "nazwa": "Kruszyn Krajeński/Kwiatowa"
-            },
-            {
-                "kod": "B13012",
-                "nazwa": "Kruszyn Krajeński/Łąkowa"
-            },
-            {
-                "kod": "B13010",
-                "nazwa": "Kruszyn Krajeński/Słoneczna"
-            },
-            {
-                "kod": "B13229",
-                "nazwa": "Kruszyn Krajeński/Słoneczna 24"
-            },
-            {
-                "kod": "B13230",
-                "nazwa": "Białe Błota/Konarowa"
-            },
-            {
-                "kod": "B13032",
-                "nazwa": "Białe Błota/Modra"
-            },
-            {
-                "kod": "B13030",
-                "nazwa": "Białe Błota/Czekoladowa"
-            },
-            {
-                "kod": "B13028",
-                "nazwa": "Białe Błota/Chlebowa"
-            },
-            {
-                "kod": "B09019",
-                "nazwa": "Błonie"
-            }
-        ],
-        "Błonie (z: Błonie)": [
             {
                 "kod": "B09019",
                 "nazwa": "Błonie"
@@ -4408,6 +4110,150 @@
     "52": {
         "Błonie": [
             {
+                "kod": "B01063",
+                "nazwa": "Dworzec Leśne"
+            },
+            {
+                "kod": "B01030",
+                "nazwa": "Leśne"
+            },
+            {
+                "kod": "B01034",
+                "nazwa": "Sułkowskiego/Czerkaska"
+            },
+            {
+                "kod": "B01048",
+                "nazwa": "Sułkowskiego/Kamienna"
+            },
+            {
+                "kod": "B03054",
+                "nazwa": "UKW"
+            },
+            {
+                "kod": "B03008",
+                "nazwa": "Paderewskiego"
+            },
+            {
+                "kod": "B03058",
+                "nazwa": "3 Maja/Markwarta"
+            },
+            {
+                "kod": "B03030",
+                "nazwa": "Rondo Jagiellonów"
+            },
+            {
+                "kod": "B10078",
+                "nazwa": "Zbożowy Rynek"
+            },
+            {
+                "kod": "B10001",
+                "nazwa": "Zbożowy Rynek"
+            },
+            {
+                "kod": "B09028",
+                "nazwa": "Nowy Rynek"
+            },
+            {
+                "kod": "B09001",
+                "nazwa": "Plac Poznański"
+            },
+            {
+                "kod": "B09004",
+                "nazwa": "Plac Poznański"
+            },
+            {
+                "kod": "B09005",
+                "nazwa": "Szubińska/Piękna"
+            },
+            {
+                "kod": "B09008",
+                "nazwa": "Szubińska/Gnieźnieńska"
+            },
+            {
+                "kod": "B09010",
+                "nazwa": "Szubińska/Żwirki i Wigury"
+            },
+            {
+                "kod": "B09015",
+                "nazwa": "Błonie"
+            }
+        ],
+        "Dworzec Leśne": [
+            {
+                "kod": "B09015",
+                "nazwa": "Błonie"
+            },
+            {
+                "kod": "B09011",
+                "nazwa": "Szubińska/Żwirki i Wigury"
+            },
+            {
+                "kod": "B09009",
+                "nazwa": "Szubińska/Gnieźnieńska"
+            },
+            {
+                "kod": "B09006",
+                "nazwa": "Szubińska/Piękna"
+            },
+            {
+                "kod": "B09002",
+                "nazwa": "Plac Poznański"
+            },
+            {
+                "kod": "B09077",
+                "nazwa": "Grudziądzka/Urząd Miasta"
+            },
+            {
+                "kod": "B09029",
+                "nazwa": "Nowy Rynek"
+            },
+            {
+                "kod": "B10002",
+                "nazwa": "Zbożowy Rynek"
+            },
+            {
+                "kod": "B10082",
+                "nazwa": "Zbożowy Rynek"
+            },
+            {
+                "kod": "B03032",
+                "nazwa": "Rondo Jagiellonów"
+            },
+            {
+                "kod": "B03011",
+                "nazwa": "Markwarta/3 Maja"
+            },
+            {
+                "kod": "B03013",
+                "nazwa": "Rondo Ossolińskich"
+            },
+            {
+                "kod": "B03012",
+                "nazwa": "Plac Weyssenhoffa"
+            },
+            {
+                "kod": "B03053",
+                "nazwa": "UKW"
+            },
+            {
+                "kod": "B01047",
+                "nazwa": "Sułkowskiego/Kamienna"
+            },
+            {
+                "kod": "B01033",
+                "nazwa": "Sułkowskiego/Czerkaska"
+            },
+            {
+                "kod": "B01028",
+                "nazwa": "Leśne"
+            },
+            {
+                "kod": "B01063",
+                "nazwa": "Dworzec Leśne"
+            }
+        ],
+        "Błonie (z: Podkowa)": [
+            {
                 "kod": "B01002",
                 "nazwa": "Podkowa"
             },
@@ -4468,16 +4314,12 @@
                 "nazwa": "UKW"
             },
             {
-                "kod": "B99165",
-                "nazwa": "Plac Weyssenhoffa"
+                "kod": "B03008",
+                "nazwa": "Paderewskiego"
             },
             {
-                "kod": "B99166",
-                "nazwa": "Rondo Ossolińskich"
-            },
-            {
-                "kod": "B03035",
-                "nazwa": "Jagiellońska/Piotrowskiego"
+                "kod": "B03058",
+                "nazwa": "3 Maja/Markwarta"
             },
             {
                 "kod": "B03030",
@@ -4632,154 +4474,6 @@
             {
                 "kod": "B01002",
                 "nazwa": "Podkowa"
-            }
-        ],
-        "Błonie (z: Dworzec Leśne)": [
-            {
-                "kod": "B01063",
-                "nazwa": "Dworzec Leśne"
-            },
-            {
-                "kod": "B01030",
-                "nazwa": "Leśne"
-            },
-            {
-                "kod": "B01034",
-                "nazwa": "Sułkowskiego/Czerkaska"
-            },
-            {
-                "kod": "B01048",
-                "nazwa": "Sułkowskiego/Kamienna"
-            },
-            {
-                "kod": "B03054",
-                "nazwa": "UKW"
-            },
-            {
-                "kod": "B99165",
-                "nazwa": "Plac Weyssenhoffa"
-            },
-            {
-                "kod": "B99166",
-                "nazwa": "Rondo Ossolińskich"
-            },
-            {
-                "kod": "B03035",
-                "nazwa": "Jagiellońska/Piotrowskiego"
-            },
-            {
-                "kod": "B03030",
-                "nazwa": "Rondo Jagiellonów"
-            },
-            {
-                "kod": "B10078",
-                "nazwa": "Zbożowy Rynek"
-            },
-            {
-                "kod": "B10001",
-                "nazwa": "Zbożowy Rynek"
-            },
-            {
-                "kod": "B09028",
-                "nazwa": "Nowy Rynek"
-            },
-            {
-                "kod": "B09001",
-                "nazwa": "Plac Poznański"
-            },
-            {
-                "kod": "B09004",
-                "nazwa": "Plac Poznański"
-            },
-            {
-                "kod": "B09005",
-                "nazwa": "Szubińska/Piękna"
-            },
-            {
-                "kod": "B09008",
-                "nazwa": "Szubińska/Gnieźnieńska"
-            },
-            {
-                "kod": "B09010",
-                "nazwa": "Szubińska/Żwirki i Wigury"
-            },
-            {
-                "kod": "B09015",
-                "nazwa": "Błonie"
-            }
-        ],
-        "Dworzec Leśne": [
-            {
-                "kod": "B09015",
-                "nazwa": "Błonie"
-            },
-            {
-                "kod": "B09011",
-                "nazwa": "Szubińska/Żwirki i Wigury"
-            },
-            {
-                "kod": "B09009",
-                "nazwa": "Szubińska/Gnieźnieńska"
-            },
-            {
-                "kod": "B09006",
-                "nazwa": "Szubińska/Piękna"
-            },
-            {
-                "kod": "B09002",
-                "nazwa": "Plac Poznański"
-            },
-            {
-                "kod": "B09077",
-                "nazwa": "Grudziądzka/Urząd Miasta"
-            },
-            {
-                "kod": "B09029",
-                "nazwa": "Nowy Rynek"
-            },
-            {
-                "kod": "B10002",
-                "nazwa": "Zbożowy Rynek"
-            },
-            {
-                "kod": "B10082",
-                "nazwa": "Zbożowy Rynek"
-            },
-            {
-                "kod": "B03032",
-                "nazwa": "Rondo Jagiellonów"
-            },
-            {
-                "kod": "B03011",
-                "nazwa": "Markwarta/3 Maja"
-            },
-            {
-                "kod": "B03013",
-                "nazwa": "Rondo Ossolińskich"
-            },
-            {
-                "kod": "B03012",
-                "nazwa": "Plac Weyssenhoffa"
-            },
-            {
-                "kod": "B03053",
-                "nazwa": "UKW"
-            },
-            {
-                "kod": "B01047",
-                "nazwa": "Sułkowskiego/Kamienna"
-            },
-            {
-                "kod": "B01033",
-                "nazwa": "Sułkowskiego/Czerkaska"
-            },
-            {
-                "kod": "B01028",
-                "nazwa": "Leśne"
-            },
-            {
-                "kod": "B01063",
-                "nazwa": "Dworzec Leśne"
             }
         ]
     },
@@ -5268,80 +4962,6 @@
         ]
     },
     "55": {
-        "Skorupki": [
-            {
-                "kod": "B04011",
-                "nazwa": "Morska"
-            },
-            {
-                "kod": "B04006",
-                "nazwa": "Głowackiego/Bałtycka"
-            },
-            {
-                "kod": "B04004",
-                "nazwa": "Głowackiego/Gajowa"
-            },
-            {
-                "kod": "B04001",
-                "nazwa": "Powstańców Wielkopolskich/Wyszyńskiego"
-            },
-            {
-                "kod": "B03007",
-                "nazwa": "Powstańców Wielkopolskich/Lelewela"
-            },
-            {
-                "kod": "B03005",
-                "nazwa": "Rondo Wielkopolskie"
-            },
-            {
-                "kod": "B03015",
-                "nazwa": "Rondo Ossolińskich"
-            },
-            {
-                "kod": "B03035",
-                "nazwa": "Jagiellońska/Piotrowskiego"
-            },
-            {
-                "kod": "B03030",
-                "nazwa": "Rondo Jagiellonów"
-            },
-            {
-                "kod": "B10078",
-                "nazwa": "Zbożowy Rynek"
-            },
-            {
-                "kod": "B10001",
-                "nazwa": "Zbożowy Rynek"
-            },
-            {
-                "kod": "B09028",
-                "nazwa": "Nowy Rynek"
-            },
-            {
-                "kod": "B09001",
-                "nazwa": "Plac Poznański"
-            },
-            {
-                "kod": "B09004",
-                "nazwa": "Plac Poznański"
-            },
-            {
-                "kod": "B09007",
-                "nazwa": "Piękna/Szubińska"
-            },
-            {
-                "kod": "B09035",
-                "nazwa": "Solskiego/Kossaka"
-            },
-            {
-                "kod": "B09041",
-                "nazwa": "Skorupki/Czackiego"
-            },
-            {
-                "kod": "B09047",
-                "nazwa": "Skorupki"
-            }
-        ],
         "Morska": [
             {
                 "kod": "B09040",
@@ -5414,6 +5034,80 @@
             {
                 "kod": "B04011",
                 "nazwa": "Morska"
+            }
+        ],
+        "Skorupki": [
+            {
+                "kod": "B04011",
+                "nazwa": "Morska"
+            },
+            {
+                "kod": "B04006",
+                "nazwa": "Głowackiego/Bałtycka"
+            },
+            {
+                "kod": "B04004",
+                "nazwa": "Głowackiego/Gajowa"
+            },
+            {
+                "kod": "B04001",
+                "nazwa": "Powstańców Wielkopolskich/Wyszyńskiego"
+            },
+            {
+                "kod": "B03007",
+                "nazwa": "Powstańców Wielkopolskich/Lelewela"
+            },
+            {
+                "kod": "B03005",
+                "nazwa": "Rondo Wielkopolskie"
+            },
+            {
+                "kod": "B03015",
+                "nazwa": "Rondo Ossolińskich"
+            },
+            {
+                "kod": "B03035",
+                "nazwa": "Jagiellońska/Piotrowskiego"
+            },
+            {
+                "kod": "B03030",
+                "nazwa": "Rondo Jagiellonów"
+            },
+            {
+                "kod": "B10078",
+                "nazwa": "Zbożowy Rynek"
+            },
+            {
+                "kod": "B10001",
+                "nazwa": "Zbożowy Rynek"
+            },
+            {
+                "kod": "B09028",
+                "nazwa": "Nowy Rynek"
+            },
+            {
+                "kod": "B09001",
+                "nazwa": "Plac Poznański"
+            },
+            {
+                "kod": "B09004",
+                "nazwa": "Plac Poznański"
+            },
+            {
+                "kod": "B09007",
+                "nazwa": "Piękna/Szubińska"
+            },
+            {
+                "kod": "B09035",
+                "nazwa": "Solskiego/Kossaka"
+            },
+            {
+                "kod": "B09041",
+                "nazwa": "Skorupki/Czackiego"
+            },
+            {
+                "kod": "B09047",
+                "nazwa": "Skorupki"
             }
         ]
     },
@@ -5641,222 +5335,6 @@
                 "kod": "B06036",
                 "nazwa": "Belma"
             }
-        ],
-        "Glinki BFM (z: Belma)": [
-            {
-                "kod": "B06036",
-                "nazwa": "Belma"
-            },
-            {
-                "kod": "B06035",
-                "nazwa": "Łochowska"
-            },
-            {
-                "kod": "B06033",
-                "nazwa": "Nakielska/Lisia"
-            },
-            {
-                "kod": "B06031",
-                "nazwa": "Nakielska/Notecka"
-            },
-            {
-                "kod": "B06029",
-                "nazwa": "Nakielska/Tarnowska"
-            },
-            {
-                "kod": "B06027",
-                "nazwa": "Nakielska/Iglasta"
-            },
-            {
-                "kod": "B06026",
-                "nazwa": "Nakielska/Żywiecka"
-            },
-            {
-                "kod": "B06024",
-                "nazwa": "Nakielska/Wiśniowa"
-            },
-            {
-                "kod": "B06022",
-                "nazwa": "Nakielska/Pijarów"
-            },
-            {
-                "kod": "B06020",
-                "nazwa": "Nakielska/Widok"
-            },
-            {
-                "kod": "B06041",
-                "nazwa": "Wilczak"
-            },
-            {
-                "kod": "B06014",
-                "nazwa": "Nakielska/Wrzesińska"
-            },
-            {
-                "kod": "B06010",
-                "nazwa": "Nakielska/Stawowa"
-            },
-            {
-                "kod": "B06002",
-                "nazwa": "Rondo Grunwaldzkie"
-            },
-            {
-                "kod": "B09002",
-                "nazwa": "Plac Poznański"
-            },
-            {
-                "kod": "B09077",
-                "nazwa": "Grudziądzka/Urząd Miasta"
-            },
-            {
-                "kod": "B09029",
-                "nazwa": "Nowy Rynek"
-            },
-            {
-                "kod": "B10063",
-                "nazwa": "Zbożowy Rynek"
-            },
-            {
-                "kod": "B10026",
-                "nazwa": "Rondo Kujawskie"
-            },
-            {
-                "kod": "B10032",
-                "nazwa": "Wzgórze Wolności"
-            },
-            {
-                "kod": "B10037",
-                "nazwa": "Wojska Polskiego/Ujejskiego"
-            },
-            {
-                "kod": "B10041",
-                "nazwa": "Wojska Polskiego/Boya-Żeleńskiego"
-            },
-            {
-                "kod": "B10049",
-                "nazwa": "Magnuszewska/Modrakowa"
-            },
-            {
-                "kod": "B10087",
-                "nazwa": "Magnuszewska"
-            },
-            {
-                "kod": "B10060",
-                "nazwa": "Glinki/Stadion BKS Chemik"
-            },
-            {
-                "kod": "B10062",
-                "nazwa": "Glinki/Zajęcza"
-            },
-            {
-                "kod": "B11016",
-                "nazwa": "Glinki"
-            },
-            {
-                "kod": "B11022",
-                "nazwa": "Glinki/Polon"
-            },
-            {
-                "kod": "B11024",
-                "nazwa": "Glinki/Eltra"
-            },
-            {
-                "kod": "B11026",
-                "nazwa": "Glinki BFM"
-            }
-        ],
-        "Belma (z: Glinki)": [
-            {
-                "kod": "B10059",
-                "nazwa": "Glinki/Stadion BKS Chemik"
-            },
-            {
-                "kod": "B10058",
-                "nazwa": "Magnuszewska"
-            },
-            {
-                "kod": "B10050",
-                "nazwa": "Magnuszewska/Modrakowa"
-            },
-            {
-                "kod": "B10042",
-                "nazwa": "Wojska Polskiego/Boya-Żeleńskiego"
-            },
-            {
-                "kod": "B10036",
-                "nazwa": "Wojska Polskiego/Ujejskiego"
-            },
-            {
-                "kod": "B10031",
-                "nazwa": "Wzgórze Wolności"
-            },
-            {
-                "kod": "B10016",
-                "nazwa": "Rondo Kujawskie"
-            },
-            {
-                "kod": "B10001",
-                "nazwa": "Zbożowy Rynek"
-            },
-            {
-                "kod": "B09054",
-                "nazwa": "Nowy Rynek"
-            },
-            {
-                "kod": "B09003",
-                "nazwa": "Plac Poznański"
-            },
-            {
-                "kod": "B06001",
-                "nazwa": "Rondo Grunwaldzkie"
-            },
-            {
-                "kod": "B06009",
-                "nazwa": "Nakielska/Stawowa"
-            },
-            {
-                "kod": "B06013",
-                "nazwa": "Nakielska/Wrzesińska"
-            },
-            {
-                "kod": "B06040",
-                "nazwa": "Wilczak"
-            },
-            {
-                "kod": "B06019",
-                "nazwa": "Nakielska/Widok"
-            },
-            {
-                "kod": "B06021",
-                "nazwa": "Nakielska/Pijarów"
-            },
-            {
-                "kod": "B06023",
-                "nazwa": "Nakielska/Wiśniowa"
-            },
-            {
-                "kod": "B06025",
-                "nazwa": "Nakielska/Żywiecka"
-            },
-            {
-                "kod": "B06028",
-                "nazwa": "Nakielska/Tarnowska"
-            },
-            {
-                "kod": "B06030",
-                "nazwa": "Nakielska/Notecka"
-            },
-            {
-                "kod": "B06032",
-                "nazwa": "Nakielska/Lisia"
-            },
-            {
-                "kod": "B06034",
-                "nazwa": "Łochowska"
-            },
-            {
-                "kod": "B06036",
-                "nazwa": "Belma"
-            }
         ]
     },
     "57": {
@@ -6042,7 +5520,7 @@
         ]
     },
     "58": {
-        "Piaski": [
+        "Smukała": [
             {
                 "kod": "B10021",
                 "nazwa": "Plac Kościeleckich"
@@ -6146,155 +5624,9 @@
             {
                 "kod": "B05001",
                 "nazwa": "Smukała"
-            },
-            {
-                "kod": "B05092",
-                "nazwa": "Smukalska/Baranowskiego nż"
-            },
-            {
-                "kod": "B05090",
-                "nazwa": "Smukalska/Agrestowa"
-            },
-            {
-                "kod": "B05088",
-                "nazwa": "Smukalska/Sanktuarium nż"
-            },
-            {
-                "kod": "B02001",
-                "nazwa": "Piaski"
             }
         ],
         "Plac Kościeleckich": [
-            {
-                "kod": "B02075",
-                "nazwa": "Piaski"
-            },
-            {
-                "kod": "B05087",
-                "nazwa": "Smukalska/Sanktuarium nż"
-            },
-            {
-                "kod": "B05089",
-                "nazwa": "Smukalska/Agrestowa"
-            },
-            {
-                "kod": "B05091",
-                "nazwa": "Smukalska/Baranowskiego nż"
-            },
-            {
-                "kod": "B05001",
-                "nazwa": "Smukała"
-            },
-            {
-                "kod": "B05003",
-                "nazwa": "Opławiec/Biwakowa"
-            },
-            {
-                "kod": "B05005",
-                "nazwa": "Opławiec/Elektrownia"
-            },
-            {
-                "kod": "B05113",
-                "nazwa": "Opławiec/Wycieczkowa"
-            },
-            {
-                "kod": "B05007",
-                "nazwa": "Opławiec/Przedszkole"
-            },
-            {
-                "kod": "B05009",
-                "nazwa": "Opławiec/Meysnera"
-            },
-            {
-                "kod": "B05084",
-                "nazwa": "Opławiec/Soboczyńskiego"
-            },
-            {
-                "kod": "B05012",
-                "nazwa": "Opławiec/Wypoczynkowa"
-            },
-            {
-                "kod": "B05014",
-                "nazwa": "Opławiec/Kolonijna"
-            },
-            {
-                "kod": "B05016",
-                "nazwa": "Opławiec/Koronowska"
-            },
-            {
-                "kod": "B05108",
-                "nazwa": "Siedlecka/Wodociągi"
-            },
-            {
-                "kod": "B05106",
-                "nazwa": "Siedlecka/Łubinowa"
-            },
-            {
-                "kod": "B05104",
-                "nazwa": "Siedlecka/Chmielna"
-            },
-            {
-                "kod": "B05020",
-                "nazwa": "Nad Torem/Chmurna"
-            },
-            {
-                "kod": "B05022",
-                "nazwa": "Nad Torem/Karolewska"
-            },
-            {
-                "kod": "B05024",
-                "nazwa": "Nad Torem/Orlicza"
-            },
-            {
-                "kod": "B05078",
-                "nazwa": "Rondo Maczka"
-            },
-            {
-                "kod": "B05041",
-                "nazwa": "Grunwaldzka/Kraszewskiego"
-            },
-            {
-                "kod": "B05095",
-                "nazwa": "Grunwaldzka/Czarna Droga"
-            },
-            {
-                "kod": "B05039",
-                "nazwa": "Grunwaldzka/Kanałowa"
-            },
-            {
-                "kod": "B06002",
-                "nazwa": "Rondo Grunwaldzkie"
-            },
-            {
-                "kod": "B09002",
-                "nazwa": "Plac Poznański"
-            },
-            {
-                "kod": "B09077",
-                "nazwa": "Grudziądzka/Urząd Miasta"
-            },
-            {
-                "kod": "B09029",
-                "nazwa": "Nowy Rynek"
-            },
-            {
-                "kod": "B10063",
-                "nazwa": "Zbożowy Rynek"
-            },
-            {
-                "kod": "B10082",
-                "nazwa": "Zbożowy Rynek"
-            },
-            {
-                "kod": "B03030",
-                "nazwa": "Rondo Jagiellonów"
-            },
-            {
-                "kod": "B10021",
-                "nazwa": "Plac Kościeleckich"
-            }
-        ],
-        "Plac Kościeleckich (z: Smukała)": [
             {
                 "kod": "B05001",
                 "nazwa": "Smukała"
@@ -6416,7 +5748,121 @@
                 "nazwa": "Plac Kościeleckich"
             }
         ],
-        "Smukała": [
+        "Plac Kościeleckich (z: Smukała)": [
+            {
+                "kod": "B05001",
+                "nazwa": "Smukała"
+            },
+            {
+                "kod": "B05003",
+                "nazwa": "Opławiec/Biwakowa"
+            },
+            {
+                "kod": "B05005",
+                "nazwa": "Opławiec/Elektrownia"
+            },
+            {
+                "kod": "B05113",
+                "nazwa": "Opławiec/Wycieczkowa"
+            },
+            {
+                "kod": "B05007",
+                "nazwa": "Opławiec/Przedszkole"
+            },
+            {
+                "kod": "B05009",
+                "nazwa": "Opławiec/Meysnera"
+            },
+            {
+                "kod": "B05084",
+                "nazwa": "Opławiec/Soboczyńskiego"
+            },
+            {
+                "kod": "B05012",
+                "nazwa": "Opławiec/Wypoczynkowa"
+            },
+            {
+                "kod": "B05014",
+                "nazwa": "Opławiec/Kolonijna"
+            },
+            {
+                "kod": "B05016",
+                "nazwa": "Opławiec/Koronowska"
+            },
+            {
+                "kod": "B05108",
+                "nazwa": "Siedlecka/Wodociągi"
+            },
+            {
+                "kod": "B05106",
+                "nazwa": "Siedlecka/Łubinowa"
+            },
+            {
+                "kod": "B05104",
+                "nazwa": "Siedlecka/Chmielna"
+            },
+            {
+                "kod": "B05020",
+                "nazwa": "Nad Torem/Chmurna"
+            },
+            {
+                "kod": "B05022",
+                "nazwa": "Nad Torem/Karolewska"
+            },
+            {
+                "kod": "B05024",
+                "nazwa": "Nad Torem/Orlicza"
+            },
+            {
+                "kod": "B05078",
+                "nazwa": "Rondo Maczka"
+            },
+            {
+                "kod": "B05041",
+                "nazwa": "Grunwaldzka/Kraszewskiego"
+            },
+            {
+                "kod": "B05095",
+                "nazwa": "Grunwaldzka/Czarna Droga"
+            },
+            {
+                "kod": "B05039",
+                "nazwa": "Grunwaldzka/Kanałowa"
+            },
+            {
+                "kod": "B06002",
+                "nazwa": "Rondo Grunwaldzkie"
+            },
+            {
+                "kod": "B09002",
+                "nazwa": "Plac Poznański"
+            },
+            {
+                "kod": "B09077",
+                "nazwa": "Grudziądzka/Urząd Miasta"
+            },
+            {
+                "kod": "B09029",
+                "nazwa": "Nowy Rynek"
+            },
+            {
+                "kod": "B10063",
+                "nazwa": "Zbożowy Rynek"
+            },
+            {
+                "kod": "B10082",
+                "nazwa": "Zbożowy Rynek"
+            },
+            {
+                "kod": "B03030",
+                "nazwa": "Rondo Jagiellonów"
+            },
+            {
+                "kod": "B10021",
+                "nazwa": "Plac Kościeleckich"
+            }
+        ],
+        "Smukała (z: Plac Kościeleckich)": [
             {
                 "kod": "B10021",
                 "nazwa": "Plac Kościeleckich"
@@ -6578,8 +6024,16 @@
                 "nazwa": "Rondo Ossolińskich"
             },
             {
-                "kod": "B03035",
-                "nazwa": "Jagiellońska/Piotrowskiego"
+                "kod": "B03012",
+                "nazwa": "Plac Weyssenhoffa"
+            },
+            {
+                "kod": "B03008",
+                "nazwa": "Paderewskiego"
+            },
+            {
+                "kod": "B03058",
+                "nazwa": "3 Maja/Markwarta"
             },
             {
                 "kod": "B03030",
@@ -6710,6 +6164,246 @@
             {
                 "kod": "B11035",
                 "nazwa": "Kapuściska"
+            }
+        ],
+        "Łęgnowo": [
+            {
+                "kod": "B09016",
+                "nazwa": "Błonie"
+            },
+            {
+                "kod": "B09011",
+                "nazwa": "Szubińska/Żwirki i Wigury"
+            },
+            {
+                "kod": "B09009",
+                "nazwa": "Szubińska/Gnieźnieńska"
+            },
+            {
+                "kod": "B09006",
+                "nazwa": "Szubińska/Piękna"
+            },
+            {
+                "kod": "B09002",
+                "nazwa": "Plac Poznański"
+            },
+            {
+                "kod": "B09077",
+                "nazwa": "Grudziądzka/Urząd Miasta"
+            },
+            {
+                "kod": "B09029",
+                "nazwa": "Nowy Rynek"
+            },
+            {
+                "kod": "B10002",
+                "nazwa": "Zbożowy Rynek"
+            },
+            {
+                "kod": "B10082",
+                "nazwa": "Zbożowy Rynek"
+            },
+            {
+                "kod": "B03032",
+                "nazwa": "Rondo Jagiellonów"
+            },
+            {
+                "kod": "B03011",
+                "nazwa": "Markwarta/3 Maja"
+            },
+            {
+                "kod": "B03014",
+                "nazwa": "Rondo Ossolińskich"
+            },
+            {
+                "kod": "B03017",
+                "nazwa": "Skłodowskiej Curie/Jurasza"
+            },
+            {
+                "kod": "B04015",
+                "nazwa": "Skłodowskiej Curie/Gajowa"
+            },
+            {
+                "kod": "B04018",
+                "nazwa": "Skłodowskiej Curie/Bałtycka"
+            },
+            {
+                "kod": "B04020",
+                "nazwa": "Skłodowskiej Curie/Łęczycka"
+            },
+            {
+                "kod": "B04068",
+                "nazwa": "Most Kazimierza Wielkiego"
+            },
+            {
+                "kod": "B12083",
+                "nazwa": "Kazimierza Wielkiego/Toruńska"
+            },
+            {
+                "kod": "B12081",
+                "nazwa": "Prezydenta Lecha Kaczyńskiego/Sandomierska"
+            },
+            {
+                "kod": "B11027",
+                "nazwa": "Wojska Polskiego/Prezydenta Lecha Kaczyńskiego"
+            },
+            {
+                "kod": "B11031",
+                "nazwa": "Wojska Polskiego/Baczyńskiego"
+            },
+            {
+                "kod": "B11035",
+                "nazwa": "Kapuściska"
+            },
+            {
+                "kod": "B11069",
+                "nazwa": "Wojska Polskiego/Hechlińskiego"
+            },
+            {
+                "kod": "B11071",
+                "nazwa": "Wojska Polskiego/Dziatkiewicza"
+            },
+            {
+                "kod": "B11073",
+                "nazwa": "Wojska Polskiego/Petersona"
+            },
+            {
+                "kod": "B11075",
+                "nazwa": "Wulffa/Eberhardta"
+            },
+            {
+                "kod": "B11077",
+                "nazwa": "Hutnicza/Eberhardta"
+            },
+            {
+                "kod": "B12099",
+                "nazwa": "Łęgnowo"
+            },
+            {
+                "kod": "B12105",
+                "nazwa": "Łęgnowo"
+            }
+        ],
+        "Błonie (z: Łęgnowo)": [
+            {
+                "kod": "B12100",
+                "nazwa": "Łęgnowo"
+            },
+            {
+                "kod": "B11076",
+                "nazwa": "Hutnicza/Eberhardta"
+            },
+            {
+                "kod": "B11074",
+                "nazwa": "Wulffa/Eberhardta"
+            },
+            {
+                "kod": "B11072",
+                "nazwa": "Wojska Polskiego/Petersona"
+            },
+            {
+                "kod": "B11070",
+                "nazwa": "Wojska Polskiego/Dziatkiewicza"
+            },
+            {
+                "kod": "B11068",
+                "nazwa": "Wojska Polskiego/Hechlińskiego"
+            },
+            {
+                "kod": "B11036",
+                "nazwa": "Kapuściska"
+            },
+            {
+                "kod": "B11032",
+                "nazwa": "Wojska Polskiego/Baczyńskiego"
+            },
+            {
+                "kod": "B11028",
+                "nazwa": "Wojska Polskiego/Prezydenta Lecha Kaczyńskiego"
+            },
+            {
+                "kod": "B12082",
+                "nazwa": "Prezydenta Lecha Kaczyńskiego/Sandomierska"
+            },
+            {
+                "kod": "B12084",
+                "nazwa": "Kazimierza Wielkiego/Toruńska"
+            },
+            {
+                "kod": "B04069",
+                "nazwa": "Most Kazimierza Wielkiego"
+            },
+            {
+                "kod": "B04021",
+                "nazwa": "Skłodowskiej Curie/Łęczycka"
+            },
+            {
+                "kod": "B04017",
+                "nazwa": "Skłodowskiej Curie/Bałtycka"
+            },
+            {
+                "kod": "B04016",
+                "nazwa": "Skłodowskiej Curie/Gajowa"
+            },
+            {
+                "kod": "B03018",
+                "nazwa": "Skłodowskiej Curie/Jurasza"
+            },
+            {
+                "kod": "B03015",
+                "nazwa": "Rondo Ossolińskich"
+            },
+            {
+                "kod": "B03012",
+                "nazwa": "Plac Weyssenhoffa"
+            },
+            {
+                "kod": "B03008",
+                "nazwa": "Paderewskiego"
+            },
+            {
+                "kod": "B03058",
+                "nazwa": "3 Maja/Markwarta"
+            },
+            {
+                "kod": "B03030",
+                "nazwa": "Rondo Jagiellonów"
+            },
+            {
+                "kod": "B10078",
+                "nazwa": "Zbożowy Rynek"
+            },
+            {
+                "kod": "B10001",
+                "nazwa": "Zbożowy Rynek"
+            },
+            {
+                "kod": "B09028",
+                "nazwa": "Nowy Rynek"
+            },
+            {
+                "kod": "B09001",
+                "nazwa": "Plac Poznański"
+            },
+            {
+                "kod": "B09004",
+                "nazwa": "Plac Poznański"
+            },
+            {
+                "kod": "B09005",
+                "nazwa": "Szubińska/Piękna"
+            },
+            {
+                "kod": "B09008",
+                "nazwa": "Szubińska/Gnieźnieńska"
+            },
+            {
+                "kod": "B09010",
+                "nazwa": "Szubińska/Żwirki i Wigury"
+            },
+            {
+                "kod": "B09016",
+                "nazwa": "Błonie"
             }
         ]
     },
@@ -6886,16 +6580,16 @@
                 "nazwa": "Morska"
             },
             {
-                "kod": "B04009",
-                "nazwa": "Bałtycka/Głowackiego"
+                "kod": "B04006",
+                "nazwa": "Głowackiego/Bałtycka"
             },
             {
-                "kod": "B04017",
-                "nazwa": "Skłodowskiej Curie/Bałtycka"
+                "kod": "B04004",
+                "nazwa": "Głowackiego/Gajowa"
             },
             {
-                "kod": "B04016",
-                "nazwa": "Skłodowskiej Curie/Gajowa"
+                "kod": "B04065",
+                "nazwa": "Wyszyńskiego/Powstańców Wielkopolskich"
             },
             {
                 "kod": "B03018",
@@ -6906,8 +6600,16 @@
                 "nazwa": "Rondo Ossolińskich"
             },
             {
-                "kod": "B03035",
-                "nazwa": "Jagiellońska/Piotrowskiego"
+                "kod": "B03012",
+                "nazwa": "Plac Weyssenhoffa"
+            },
+            {
+                "kod": "B03008",
+                "nazwa": "Paderewskiego"
+            },
+            {
+                "kod": "B03058",
+                "nazwa": "3 Maja/Markwarta"
             },
             {
                 "kod": "B03030",
@@ -7004,16 +6706,20 @@
                 "nazwa": "Skłodowskiej Curie/Jurasza"
             },
             {
-                "kod": "B04015",
-                "nazwa": "Skłodowskiej Curie/Gajowa"
+                "kod": "B04014",
+                "nazwa": "Rondo Skrzetuskie"
             },
             {
-                "kod": "B04019",
-                "nazwa": "Bałtycka/Skłodowskiej Curie"
+                "kod": "B04003",
+                "nazwa": "Powstańców Wielkopolskich/Wyszyńskiego"
             },
             {
-                "kod": "B04008",
-                "nazwa": "Bałtycka/Głowackiego"
+                "kod": "B04005",
+                "nazwa": "Głowackiego/Gajowa"
+            },
+            {
+                "kod": "B04007",
+                "nazwa": "Głowackiego/Bałtycka"
             },
             {
                 "kod": "B04012",
@@ -7096,16 +6802,12 @@
                 "nazwa": "Stroma/Kossaka"
             },
             {
-                "kod": "B09071",
-                "nazwa": "Skorupki/Jordanowska"
+                "kod": "B99203",
+                "nazwa": "Leszczyńskiego"
             },
             {
-                "kod": "B09068",
-                "nazwa": "Skorupki/Orla"
-            },
-            {
-                "kod": "B09066",
-                "nazwa": "Ugory/Nowodworska"
+                "kod": "B09037",
+                "nazwa": "Solskiego/Bielicka"
             },
             {
                 "kod": "B09039",
@@ -7138,20 +6840,16 @@
                 "nazwa": "Rondo Kujawskie"
             },
             {
-                "kod": "B09064",
-                "nazwa": "Ugory/Solskiego"
+                "kod": "B09038",
+                "nazwa": "Solskiego/Ugory"
             },
             {
-                "kod": "B09065",
-                "nazwa": "Ugory/Nowodworska"
+                "kod": "B09055",
+                "nazwa": "Bielicka-Solskiego"
             },
             {
-                "kod": "B09067",
-                "nazwa": "Skorupki/Orla"
-            },
-            {
-                "kod": "B09072",
-                "nazwa": "Skorupki/Jordanowska"
+                "kod": "B99202",
+                "nazwa": "Leszczyńskiego"
             },
             {
                 "kod": "B09031",
@@ -7250,6 +6948,10 @@
                 "nazwa": "Nakielska/Wrzesińska"
             },
             {
+                "kod": "B06042",
+                "nazwa": "Nakielska/Słoneczna"
+            },
+            {
                 "kod": "B06040",
                 "nazwa": "Wilczak"
             },
@@ -7290,6 +6992,138 @@
             {
                 "kod": "B06041",
                 "nazwa": "Wilczak"
+            },
+            {
+                "kod": "B06043",
+                "nazwa": "Nakielska/Słoneczna"
+            },
+            {
+                "kod": "B06014",
+                "nazwa": "Nakielska/Wrzesińska"
+            },
+            {
+                "kod": "B06010",
+                "nazwa": "Nakielska/Stawowa"
+            },
+            {
+                "kod": "B06003",
+                "nazwa": "Rondo Grunwaldzkie"
+            },
+            {
+                "kod": "B02058",
+                "nazwa": "Garbary"
+            }
+        ],
+        "Belma": [
+            {
+                "kod": "B02058",
+                "nazwa": "Garbary"
+            },
+            {
+                "kod": "B06001",
+                "nazwa": "Rondo Grunwaldzkie"
+            },
+            {
+                "kod": "B06009",
+                "nazwa": "Nakielska/Stawowa"
+            },
+            {
+                "kod": "B06013",
+                "nazwa": "Nakielska/Wrzesińska"
+            },
+            {
+                "kod": "B06042",
+                "nazwa": "Nakielska/Słoneczna"
+            },
+            {
+                "kod": "B06040",
+                "nazwa": "Wilczak"
+            },
+            {
+                "kod": "B06019",
+                "nazwa": "Nakielska/Widok"
+            },
+            {
+                "kod": "B06021",
+                "nazwa": "Nakielska/Pijarów"
+            },
+            {
+                "kod": "B06023",
+                "nazwa": "Nakielska/Wiśniowa"
+            },
+            {
+                "kod": "B06025",
+                "nazwa": "Nakielska/Żywiecka"
+            },
+            {
+                "kod": "B06028",
+                "nazwa": "Nakielska/Tarnowska"
+            },
+            {
+                "kod": "B06030",
+                "nazwa": "Nakielska/Notecka"
+            },
+            {
+                "kod": "B06032",
+                "nazwa": "Nakielska/Lisia"
+            },
+            {
+                "kod": "B06034",
+                "nazwa": "Łochowska"
+            },
+            {
+                "kod": "B06036",
+                "nazwa": "Belma"
+            }
+        ],
+        "Garbary (z: Belma)": [
+            {
+                "kod": "B06036",
+                "nazwa": "Belma"
+            },
+            {
+                "kod": "B06035",
+                "nazwa": "Łochowska"
+            },
+            {
+                "kod": "B06033",
+                "nazwa": "Nakielska/Lisia"
+            },
+            {
+                "kod": "B06031",
+                "nazwa": "Nakielska/Notecka"
+            },
+            {
+                "kod": "B06029",
+                "nazwa": "Nakielska/Tarnowska"
+            },
+            {
+                "kod": "B06027",
+                "nazwa": "Nakielska/Iglasta"
+            },
+            {
+                "kod": "B06026",
+                "nazwa": "Nakielska/Żywiecka"
+            },
+            {
+                "kod": "B06024",
+                "nazwa": "Nakielska/Wiśniowa"
+            },
+            {
+                "kod": "B06022",
+                "nazwa": "Nakielska/Pijarów"
+            },
+            {
+                "kod": "B06020",
+                "nazwa": "Nakielska/Widok"
+            },
+            {
+                "kod": "B06041",
+                "nazwa": "Wilczak"
+            },
+            {
+                "kod": "B06043",
+                "nazwa": "Nakielska/Słoneczna"
             },
             {
                 "kod": "B06014",
@@ -7364,16 +7198,12 @@
                 "nazwa": "Rondo Wielkopolskie"
             },
             {
-                "kod": "B99165",
-                "nazwa": "Plac Weyssenhoffa"
+                "kod": "B03008",
+                "nazwa": "Paderewskiego"
             },
             {
-                "kod": "B99166",
-                "nazwa": "Rondo Ossolińskich"
-            },
-            {
-                "kod": "B03035",
-                "nazwa": "Jagiellońska/Piotrowskiego"
+                "kod": "B03058",
+                "nazwa": "3 Maja/Markwarta"
             },
             {
                 "kod": "B03030",
@@ -7396,28 +7226,20 @@
                 "nazwa": "Brzozowa/Bielicka"
             },
             {
-                "kod": "B09049",
-                "nazwa": "Inowrocławska/Zajezdnia"
+                "kod": "B09036",
+                "nazwa": "Solskiego/Bielicka"
             },
             {
-                "kod": "B09045",
-                "nazwa": "Inowrocławska/Skorupki"
-            },
-            {
-                "kod": "B09040",
+                "kod": "B09041",
                 "nazwa": "Skorupki/Czackiego"
             },
             {
-                "kod": "B09034",
-                "nazwa": "Solskiego/Kossaka"
+                "kod": "B99199",
+                "nazwa": "Skorupki"
             },
             {
-                "kod": "B09005",
-                "nazwa": "Szubińska/Piękna"
-            },
-            {
-                "kod": "B09008",
-                "nazwa": "Szubińska/Gnieźnieńska"
+                "kod": "B09043",
+                "nazwa": "Żwirki i Wigury/Jaskółcza"
             },
             {
                 "kod": "B09056",
@@ -7454,31 +7276,23 @@
                 "nazwa": "Szubińska/Żwirki i Wigury"
             },
             {
-                "kod": "B09009",
-                "nazwa": "Szubińska/Gnieźnieńska"
+                "kod": "B09042",
+                "nazwa": "Żwirki i Wigury/Jaskółcza"
             },
             {
-                "kod": "B09007",
-                "nazwa": "Piękna/Szubińska"
+                "kod": "B09047",
+                "nazwa": "Skorupki"
             },
             {
-                "kod": "B09035",
-                "nazwa": "Solskiego/Kossaka"
-            },
-            {
-                "kod": "B09041",
+                "kod": "B09040",
                 "nazwa": "Skorupki/Czackiego"
             },
             {
-                "kod": "B09044",
-                "nazwa": "Inowrocławska/Skorupki"
+                "kod": "B99198",
+                "nazwa": "Solskiego/Bielicka"
             },
             {
-                "kod": "B09048",
-                "nazwa": "Inowrocławska/Zajezdnia"
-            },
-            {
-                "kod": "B09050",
+                "kod": "B99197",
                 "nazwa": "Brzozowa/Bielicka"
             },
             {
@@ -7670,16 +7484,16 @@
                 "nazwa": "Fordońska/Wiadukt"
             },
             {
-                "kod": "B07065",
-                "nazwa": "Rondo Buxakowskiego"
+                "kod": "B07037",
+                "nazwa": "Fordon/Rynek"
             },
             {
-                "kod": "B08052",
-                "nazwa": "Andersa/Kasztelańska"
+                "kod": "B07039",
+                "nazwa": "Wyzwolenia/Styki"
             },
             {
-                "kod": "B08109",
-                "nazwa": "Andersa/Wolna"
+                "kod": "B08001",
+                "nazwa": "Wyzwolenia/Swobodna"
             },
             {
                 "kod": "B08005",
@@ -7704,20 +7518,158 @@
                 "nazwa": "Piłsudskiego/Swobodna"
             },
             {
-                "kod": "B08006",
+                "kod": "B08069",
                 "nazwa": "Niepodległości"
             },
             {
-                "kod": "B08108",
-                "nazwa": "Andersa/Wolna"
+                "kod": "B08002",
+                "nazwa": "Wyzwolenia/Swobodna"
             },
             {
-                "kod": "B08105",
-                "nazwa": "Kasztelańska/Andersa"
+                "kod": "B07040",
+                "nazwa": "Wyzwolenia/Styki"
             },
             {
-                "kod": "B07066",
-                "nazwa": "Rondo Buxakowskiego"
+                "kod": "B07038",
+                "nazwa": "Fordon/Rynek"
+            },
+            {
+                "kod": "B07036",
+                "nazwa": "Fordońska/Wiadukt"
+            },
+            {
+                "kod": "B07033",
+                "nazwa": "Dworzec Fordon"
+            },
+            {
+                "kod": "B07030",
+                "nazwa": "Fordońska/Wyszogrodzka"
+            },
+            {
+                "kod": "B07028",
+                "nazwa": "Dworzec/Politechnika"
+            },
+            {
+                "kod": "B07026",
+                "nazwa": "Fordońska/Traktorzystów"
+            },
+            {
+                "kod": "B07055",
+                "nazwa": "Fordońska/Łowicka"
+            },
+            {
+                "kod": "B07014",
+                "nazwa": "Fordońska/Wiślana"
+            },
+            {
+                "kod": "B07012",
+                "nazwa": "Fordońska/Sochaczewska"
+            },
+            {
+                "kod": "B07010",
+                "nazwa": "Fordońska/Kapliczna"
+            },
+            {
+                "kod": "B07002",
+                "nazwa": "Dworzec Wschód"
+            },
+            {
+                "kod": "B04045",
+                "nazwa": "Fordońska/Wyścigowa"
+            },
+            {
+                "kod": "B04041",
+                "nazwa": "Fordońska/Fabryczna"
+            },
+            {
+                "kod": "B04037",
+                "nazwa": "Fordońska/Szajnochy"
+            },
+            {
+                "kod": "B04033",
+                "nazwa": "Fordońska/Bałtycka"
+            },
+            {
+                "kod": "B04070",
+                "nazwa": "Fordońska/Gajowa"
+            },
+            {
+                "kod": "B04028",
+                "nazwa": "Rondo Fordońskie"
+            },
+            {
+                "kod": "B04014",
+                "nazwa": "Rondo Skrzetuskie"
+            },
+            {
+                "kod": "B04002",
+                "nazwa": "Powstańców Wielkopolskich/Wyszyńskiego"
+            },
+            {
+                "kod": "B03007",
+                "nazwa": "Powstańców Wielkopolskich/Lelewela"
+            },
+            {
+                "kod": "B03053",
+                "nazwa": "UKW"
+            },
+            {
+                "kod": "B01047",
+                "nazwa": "Sułkowskiego/Kamienna"
+            },
+            {
+                "kod": "B01033",
+                "nazwa": "Sułkowskiego/Czerkaska"
+            },
+            {
+                "kod": "B01028",
+                "nazwa": "Leśne"
+            },
+            {
+                "kod": "B01063",
+                "nazwa": "Dworzec Leśne"
+            }
+        ],
+        "Dworzec Leśne (z: Łoskoń)": [
+            {
+                "kod": "B08076",
+                "nazwa": "Łoskoń"
+            },
+            {
+                "kod": "B08017",
+                "nazwa": "Bora Komorowskiego/Braci Bażańskich"
+            },
+            {
+                "kod": "B08019",
+                "nazwa": "Bora Komorowskiego/Gieryna"
+            },
+            {
+                "kod": "B08021",
+                "nazwa": "Bora Komorowskiego/Kiedrowskiego"
+            },
+            {
+                "kod": "B08025",
+                "nazwa": "Nad Wisłą"
+            },
+            {
+                "kod": "B08023",
+                "nazwa": "Piłsudskiego/Swobodna"
+            },
+            {
+                "kod": "B08069",
+                "nazwa": "Niepodległości"
+            },
+            {
+                "kod": "B08002",
+                "nazwa": "Wyzwolenia/Swobodna"
+            },
+            {
+                "kod": "B07040",
+                "nazwa": "Wyzwolenia/Styki"
+            },
+            {
+                "kod": "B07038",
+                "nazwa": "Fordon/Rynek"
             },
             {
                 "kod": "B07036",
@@ -7910,16 +7862,16 @@
                 "nazwa": "Fordońska/Wiadukt"
             },
             {
-                "kod": "B07065",
-                "nazwa": "Rondo Buxakowskiego"
+                "kod": "B07037",
+                "nazwa": "Fordon/Rynek"
             },
             {
-                "kod": "B08052",
-                "nazwa": "Andersa/Kasztelańska"
+                "kod": "B07039",
+                "nazwa": "Wyzwolenia/Styki"
             },
             {
-                "kod": "B08109",
-                "nazwa": "Andersa/Wolna"
+                "kod": "B08001",
+                "nazwa": "Wyzwolenia/Swobodna"
             },
             {
                 "kod": "B08005",
@@ -7948,144 +7900,6 @@
             {
                 "kod": "B08075",
                 "nazwa": "Łoskoń"
-            }
-        ],
-        "Dworzec Leśne (z: Łoskoń)": [
-            {
-                "kod": "B08076",
-                "nazwa": "Łoskoń"
-            },
-            {
-                "kod": "B08017",
-                "nazwa": "Bora Komorowskiego/Braci Bażańskich"
-            },
-            {
-                "kod": "B08019",
-                "nazwa": "Bora Komorowskiego/Gieryna"
-            },
-            {
-                "kod": "B08021",
-                "nazwa": "Bora Komorowskiego/Kiedrowskiego"
-            },
-            {
-                "kod": "B08025",
-                "nazwa": "Nad Wisłą"
-            },
-            {
-                "kod": "B08023",
-                "nazwa": "Piłsudskiego/Swobodna"
-            },
-            {
-                "kod": "B08006",
-                "nazwa": "Niepodległości"
-            },
-            {
-                "kod": "B08108",
-                "nazwa": "Andersa/Wolna"
-            },
-            {
-                "kod": "B08105",
-                "nazwa": "Kasztelańska/Andersa"
-            },
-            {
-                "kod": "B07066",
-                "nazwa": "Rondo Buxakowskiego"
-            },
-            {
-                "kod": "B07036",
-                "nazwa": "Fordońska/Wiadukt"
-            },
-            {
-                "kod": "B07033",
-                "nazwa": "Dworzec Fordon"
-            },
-            {
-                "kod": "B07030",
-                "nazwa": "Fordońska/Wyszogrodzka"
-            },
-            {
-                "kod": "B07028",
-                "nazwa": "Dworzec/Politechnika"
-            },
-            {
-                "kod": "B07026",
-                "nazwa": "Fordońska/Traktorzystów"
-            },
-            {
-                "kod": "B07055",
-                "nazwa": "Fordońska/Łowicka"
-            },
-            {
-                "kod": "B07014",
-                "nazwa": "Fordońska/Wiślana"
-            },
-            {
-                "kod": "B07012",
-                "nazwa": "Fordońska/Sochaczewska"
-            },
-            {
-                "kod": "B07010",
-                "nazwa": "Fordońska/Kapliczna"
-            },
-            {
-                "kod": "B07002",
-                "nazwa": "Dworzec Wschód"
-            },
-            {
-                "kod": "B04045",
-                "nazwa": "Fordońska/Wyścigowa"
-            },
-            {
-                "kod": "B04041",
-                "nazwa": "Fordońska/Fabryczna"
-            },
-            {
-                "kod": "B04037",
-                "nazwa": "Fordońska/Szajnochy"
-            },
-            {
-                "kod": "B04033",
-                "nazwa": "Fordońska/Bałtycka"
-            },
-            {
-                "kod": "B04070",
-                "nazwa": "Fordońska/Gajowa"
-            },
-            {
-                "kod": "B04028",
-                "nazwa": "Rondo Fordońskie"
-            },
-            {
-                "kod": "B04014",
-                "nazwa": "Rondo Skrzetuskie"
-            },
-            {
-                "kod": "B04002",
-                "nazwa": "Powstańców Wielkopolskich/Wyszyńskiego"
-            },
-            {
-                "kod": "B03007",
-                "nazwa": "Powstańców Wielkopolskich/Lelewela"
-            },
-            {
-                "kod": "B03053",
-                "nazwa": "UKW"
-            },
-            {
-                "kod": "B01047",
-                "nazwa": "Sułkowskiego/Kamienna"
-            },
-            {
-                "kod": "B01033",
-                "nazwa": "Sułkowskiego/Czerkaska"
-            },
-            {
-                "kod": "B01028",
-                "nazwa": "Leśne"
-            },
-            {
-                "kod": "B01063",
-                "nazwa": "Dworzec Leśne"
             }
         ]
     },
@@ -8126,6 +7940,10 @@
             {
                 "kod": "B02050",
                 "nazwa": "Hetmańska/Kaszubska"
+            },
+            {
+                "kod": "B02079",
+                "nazwa": "Plac Piastowski"
             },
             {
                 "kod": "B02039",
@@ -8460,28 +8278,20 @@
                 "nazwa": "Brzozowa/Bielicka"
             },
             {
-                "kod": "B09049",
-                "nazwa": "Inowrocławska/Zajezdnia"
+                "kod": "B09036",
+                "nazwa": "Solskiego/Bielicka"
             },
             {
-                "kod": "B09045",
-                "nazwa": "Inowrocławska/Skorupki"
-            },
-            {
-                "kod": "B09040",
+                "kod": "B09041",
                 "nazwa": "Skorupki/Czackiego"
             },
             {
-                "kod": "B09034",
-                "nazwa": "Solskiego/Kossaka"
+                "kod": "B99199",
+                "nazwa": "Skorupki"
             },
             {
-                "kod": "B09005",
-                "nazwa": "Szubińska/Piękna"
-            },
-            {
-                "kod": "B09008",
-                "nazwa": "Szubińska/Gnieźnieńska"
+                "kod": "B09043",
+                "nazwa": "Żwirki i Wigury/Jaskółcza"
             },
             {
                 "kod": "B09056",
@@ -8502,31 +8312,23 @@
                 "nazwa": "Szubińska/Żwirki i Wigury"
             },
             {
-                "kod": "B09009",
-                "nazwa": "Szubińska/Gnieźnieńska"
+                "kod": "B09042",
+                "nazwa": "Żwirki i Wigury/Jaskółcza"
             },
             {
-                "kod": "B09007",
-                "nazwa": "Piękna/Szubińska"
+                "kod": "B09047",
+                "nazwa": "Skorupki"
             },
             {
-                "kod": "B09035",
-                "nazwa": "Solskiego/Kossaka"
-            },
-            {
-                "kod": "B09041",
+                "kod": "B09040",
                 "nazwa": "Skorupki/Czackiego"
             },
             {
-                "kod": "B09044",
-                "nazwa": "Inowrocławska/Skorupki"
+                "kod": "B99198",
+                "nazwa": "Solskiego/Bielicka"
             },
             {
-                "kod": "B09048",
-                "nazwa": "Inowrocławska/Zajezdnia"
-            },
-            {
-                "kod": "B09050",
+                "kod": "B99197",
                 "nazwa": "Brzozowa/Bielicka"
             },
             {
@@ -9520,44 +9322,6 @@
         ]
     },
     "76": {
-        "Kazimierza Wielkiego": [
-            {
-                "kod": "B03030",
-                "nazwa": "Rondo Jagiellonów"
-            },
-            {
-                "kod": "B10081",
-                "nazwa": "Zbożowy Rynek"
-            },
-            {
-                "kod": "B10083",
-                "nazwa": "Babia Wieś"
-            },
-            {
-                "kod": "B10085",
-                "nazwa": "Toruńska/Żupy"
-            },
-            {
-                "kod": "B99065",
-                "nazwa": "Toruńska Hala"
-            },
-            {
-                "kod": "B11005",
-                "nazwa": "Rondo Toruńskie"
-            },
-            {
-                "kod": "B11080",
-                "nazwa": "Toruńska/Spokojna"
-            },
-            {
-                "kod": "B11044",
-                "nazwa": "Toruńska/Łuczniczki"
-            },
-            {
-                "kod": "B12006",
-                "nazwa": "Kazimierza Wielkiego/Toruńska"
-            }
-        ],
         "Rondo Jagiellonów": [
             {
                 "kod": "B12039",
@@ -9599,24 +9363,66 @@
                 "kod": "B03030",
                 "nazwa": "Rondo Jagiellonów"
             }
+        ],
+        "Smoleńska": [
+            {
+                "kod": "B03030",
+                "nazwa": "Rondo Jagiellonów"
+            },
+            {
+                "kod": "B10081",
+                "nazwa": "Zbożowy Rynek"
+            },
+            {
+                "kod": "B10083",
+                "nazwa": "Babia Wieś"
+            },
+            {
+                "kod": "B10085",
+                "nazwa": "Toruńska/Żupy"
+            },
+            {
+                "kod": "B99065",
+                "nazwa": "Toruńska Hala"
+            },
+            {
+                "kod": "B11005",
+                "nazwa": "Rondo Toruńskie"
+            },
+            {
+                "kod": "B11080",
+                "nazwa": "Toruńska/Spokojna"
+            },
+            {
+                "kod": "B11044",
+                "nazwa": "Toruńska/Łuczniczki"
+            },
+            {
+                "kod": "B12036",
+                "nazwa": "Nowotoruńska/Prezydenta Lecha Kaczyńskiego"
+            },
+            {
+                "kod": "B12038",
+                "nazwa": "Smoleńska/Kielecka"
+            },
+            {
+                "kod": "B12040",
+                "nazwa": "Smoleńska/Budowlana"
+            },
+            {
+                "kod": "B12042",
+                "nazwa": "Smoleńska/Pińczowska"
+            }
         ]
     },
     "77": {
         "Morska": [
             {
-                "kod": "B05064",
-                "nazwa": "Niklowa"
-            },
-            {
-                "kod": "B05062",
-                "nazwa": "Srebrna/Spiżowa"
-            },
-            {
                 "kod": "B05060",
                 "nazwa": "Srebrna/Stalowa"
             },
             {
-                "kod": "B99190",
+                "kod": "B05058",
                 "nazwa": "Podmiejska/Kruszyńska"
             },
             {
@@ -9708,7 +9514,7 @@
                 "nazwa": "Morska"
             }
         ],
-        "Niklowa": [
+        "Srebrna": [
             {
                 "kod": "B04012",
                 "nazwa": "Morska"
@@ -9798,27 +9604,228 @@
                 "nazwa": "Kruszyńska/Sowia"
             },
             {
-                "kod": "B99189",
-                "nazwa": "Podmiejska/Kruszyńska"
+                "kod": "B99192",
+                "nazwa": "Kruszyńska/Podmiejska"
             },
             {
-                "kod": "B05059",
-                "nazwa": "Srebrna/Stalowa"
+                "kod": "B99209",
+                "nazwa": "Ołowiana/Stalowa"
             },
             {
-                "kod": "B05061",
-                "nazwa": "Srebrna/Spiżowa"
-            },
-            {
-                "kod": "B05063",
+                "kod": "B99204",
                 "nazwa": "Spiżowa/Ołowiana"
             },
             {
-                "kod": "B05064",
-                "nazwa": "Niklowa"
+                "kod": "B99205",
+                "nazwa": "Srebrna/Spiżowa"
+            }
+        ],
+        "Morska (z: Srebrna)": [
+            {
+                "kod": "B05060",
+                "nazwa": "Srebrna/Stalowa"
+            },
+            {
+                "kod": "B05058",
+                "nazwa": "Podmiejska/Kruszyńska"
+            },
+            {
+                "kod": "B05075",
+                "nazwa": "Kruszyńska/Sowia"
+            },
+            {
+                "kod": "B05073",
+                "nazwa": "Kruszyńska/Krańcowa"
+            },
+            {
+                "kod": "B05071",
+                "nazwa": "Mińska/Plonowa"
+            },
+            {
+                "kod": "B05069",
+                "nazwa": "Mińska/Studzienna"
+            },
+            {
+                "kod": "B05067",
+                "nazwa": "Dworzec Zachód"
+            },
+            {
+                "kod": "B05098",
+                "nazwa": "Bronikowskiego/Śluzowa"
+            },
+            {
+                "kod": "B05093",
+                "nazwa": "Rondo Maczka"
+            },
+            {
+                "kod": "B05041",
+                "nazwa": "Grunwaldzka/Kraszewskiego"
+            },
+            {
+                "kod": "B05095",
+                "nazwa": "Grunwaldzka/Czarna Droga"
+            },
+            {
+                "kod": "B05039",
+                "nazwa": "Grunwaldzka/Kanałowa"
+            },
+            {
+                "kod": "B06003",
+                "nazwa": "Rondo Grunwaldzkie"
+            },
+            {
+                "kod": "B02057",
+                "nazwa": "Garbary"
+            },
+            {
+                "kod": "B02048",
+                "nazwa": "Plac Piastowski"
+            },
+            {
+                "kod": "B02080",
+                "nazwa": "Śniadeckich/Sienkiewicza"
+            },
+            {
+                "kod": "B03019",
+                "nazwa": "Gdańska/Cieszkowskiego"
+            },
+            {
+                "kod": "B03002",
+                "nazwa": "Mickiewicza/Teatr Polski"
+            },
+            {
+                "kod": "B03004",
+                "nazwa": "Rondo Wielkopolskie"
+            },
+            {
+                "kod": "B03006",
+                "nazwa": "Powstańców Wielkopolskich/Lelewela"
+            },
+            {
+                "kod": "B04003",
+                "nazwa": "Powstańców Wielkopolskich/Wyszyńskiego"
+            },
+            {
+                "kod": "B04005",
+                "nazwa": "Głowackiego/Gajowa"
+            },
+            {
+                "kod": "B04007",
+                "nazwa": "Głowackiego/Bałtycka"
+            },
+            {
+                "kod": "B04012",
+                "nazwa": "Morska"
+            }
+        ],
+        "Srebrna (z: Morska)": [
+            {
+                "kod": "B04012",
+                "nazwa": "Morska"
+            },
+            {
+                "kod": "B04006",
+                "nazwa": "Głowackiego/Bałtycka"
+            },
+            {
+                "kod": "B04004",
+                "nazwa": "Głowackiego/Gajowa"
+            },
+            {
+                "kod": "B04001",
+                "nazwa": "Powstańców Wielkopolskich/Wyszyńskiego"
+            },
+            {
+                "kod": "B03007",
+                "nazwa": "Powstańców Wielkopolskich/Lelewela"
+            },
+            {
+                "kod": "B03003",
+                "nazwa": "Rondo Wielkopolskie"
+            },
+            {
+                "kod": "B03001",
+                "nazwa": "Mickiewicza/Teatr Polski"
+            },
+            {
+                "kod": "B02050",
+                "nazwa": "Hetmańska/Kaszubska"
+            },
+            {
+                "kod": "B02034",
+                "nazwa": "Dworzec Główny"
+            },
+            {
+                "kod": "B02081",
+                "nazwa": "Królowej Jadwigi/Astoria"
+            },
+            {
+                "kod": "B02058",
+                "nazwa": "Garbary"
+            },
+            {
+                "kod": "B06004",
+                "nazwa": "Rondo Grunwaldzkie"
+            },
+            {
+                "kod": "B05038",
+                "nazwa": "Grunwaldzka/Kanałowa"
+            },
+            {
+                "kod": "B05096",
+                "nazwa": "Grunwaldzka/Czarna Droga"
+            },
+            {
+                "kod": "B05040",
+                "nazwa": "Grunwaldzka/Kraszewskiego"
+            },
+            {
+                "kod": "B05093",
+                "nazwa": "Rondo Maczka"
+            },
+            {
+                "kod": "B05097",
+                "nazwa": "Bronikowskiego/Śluzowa"
+            },
+            {
+                "kod": "B05066",
+                "nazwa": "Dworzec Zachód"
+            },
+            {
+                "kod": "B05068",
+                "nazwa": "Mińska/Studzienna"
+            },
+            {
+                "kod": "B05070",
+                "nazwa": "Mińska/Plonowa"
+            },
+            {
+                "kod": "B05072",
+                "nazwa": "Kruszyńska/Krańcowa"
+            },
+            {
+                "kod": "B05074",
+                "nazwa": "Kruszyńska/Sowia"
+            },
+            {
+                "kod": "B99192",
+                "nazwa": "Kruszyńska/Podmiejska"
+            },
+            {
+                "kod": "B99209",
+                "nazwa": "Ołowiana/Stalowa"
+            },
+            {
+                "kod": "B99204",
+                "nazwa": "Spiżowa/Ołowiana"
+            },
+            {
+                "kod": "B99205",
+                "nazwa": "Srebrna/Spiżowa"
             }
         ]
     },
+
     "79": {
         "Glinki": [
             {
@@ -9914,6 +9921,202 @@
             {
                 "kod": "B10053",
                 "nazwa": "Glinki/Cmentarna"
+            },
+            {
+                "kod": "B10095",
+                "nazwa": "Trasa Uniwersytecka/Ujejskiego"
+            },
+            {
+                "kod": "B10031",
+                "nazwa": "Wzgórze Wolności"
+            },
+            {
+                "kod": "B10015",
+                "nazwa": "Rondo Kujawskie"
+            },
+            {
+                "kod": "B09038",
+                "nazwa": "Solskiego/Ugory"
+            },
+            {
+                "kod": "B09036",
+                "nazwa": "Solskiego/Bielicka"
+            },
+            {
+                "kod": "B09034",
+                "nazwa": "Solskiego/Kossaka"
+            },
+            {
+                "kod": "B09006",
+                "nazwa": "Szubińska/Piękna"
+            },
+            {
+                "kod": "B09003",
+                "nazwa": "Plac Poznański"
+            },
+            {
+                "kod": "B06003",
+                "nazwa": "Rondo Grunwaldzkie"
+            },
+            {
+                "kod": "B02057",
+                "nazwa": "Garbary"
+            },
+            {
+                "kod": "B02047",
+                "nazwa": "Warszawska/Fredry"
+            },
+            {
+                "kod": "B02039",
+                "nazwa": "Dworzec Główny"
+            },
+            {
+                "kod": "B02044",
+                "nazwa": "Rycerska"
+            }
+        ],
+        "Glinki(W)": [
+            {
+                "kod": "B02044",
+                "nazwa": "Rycerska"
+            },
+            {
+                "kod": "B02034",
+                "nazwa": "Dworzec Główny"
+            },
+            {
+                "kod": "B02081",
+                "nazwa": "Królowej Jadwigi/Astoria"
+            },
+            {
+                "kod": "B02058",
+                "nazwa": "Garbary"
+            },
+            {
+                "kod": "B06002",
+                "nazwa": "Rondo Grunwaldzkie"
+            },
+            {
+                "kod": "B09004",
+                "nazwa": "Plac Poznański"
+            },
+            {
+                "kod": "B09007",
+                "nazwa": "Piękna/Szubińska"
+            },
+            {
+                "kod": "B09035",
+                "nazwa": "Solskiego/Kossaka"
+            },
+            {
+                "kod": "B09037",
+                "nazwa": "Solskiego/Bielicka"
+            },
+            {
+                "kod": "B09039",
+                "nazwa": "Solskiego/Ugory"
+            },
+            {
+                "kod": "B10026",
+                "nazwa": "Rondo Kujawskie"
+            },
+            {
+                "kod": "B10093",
+                "nazwa": "Wzgórze Wolności"
+            },
+            {
+                "kod": "B10094",
+                "nazwa": "Trasa Uniwersytecka/Ujejskiego"
+            },
+            {
+                "kod": "B10068",
+                "nazwa": "Cmentarna/Glinki"
+            },
+            {
+                "kod": "B10070",
+                "nazwa": "Cmentarna/Gniewkowska"
+            },
+            {
+                "kod": "B10072",
+                "nazwa": "Cmentarna/Dobrzyńska"
+            },
+            {
+                "kod": "B10074",
+                "nazwa": "Wąbrzeska"
+            },
+            {
+                "kod": "B10073",
+                "nazwa": "Cmentarna/Dobrzyńska"
+            },
+            {
+                "kod": "B10071",
+                "nazwa": "Cmentarna/Gniewkowska"
+            },
+            {
+                "kod": "B10069",
+                "nazwa": "Cmentarna/Glinki"
+            },
+            {
+                "kod": "B10087",
+                "nazwa": "Magnuszewska"
+            },
+            {
+                "kod": "B10060",
+                "nazwa": "Glinki/Stadion BKS Chemik"
+            },
+            {
+                "kod": "B10062",
+                "nazwa": "Glinki/Zajęcza"
+            },
+            {
+                "kod": "B11079",
+                "nazwa": "Glinki"
+            }
+        ],
+        "Rycerska(W)": [
+            {
+                "kod": "B10059",
+                "nazwa": "Glinki/Stadion BKS Chemik"
+            },
+            {
+                "kod": "B10057",
+                "nazwa": "Magnuszewska"
+            },
+            {
+                "kod": "B10055",
+                "nazwa": "Glinki/Zelwerowicza"
+            },
+            {
+                "kod": "B10053",
+                "nazwa": "Glinki/Cmentarna"
+            },
+            {
+                "kod": "B10068",
+                "nazwa": "Cmentarna/Glinki"
+            },
+            {
+                "kod": "B10070",
+                "nazwa": "Cmentarna/Gniewkowska"
+            },
+            {
+                "kod": "B10072",
+                "nazwa": "Cmentarna/Dobrzyńska"
+            },
+            {
+                "kod": "B10074",
+                "nazwa": "Wąbrzeska"
+            },
+            {
+                "kod": "B10073",
+                "nazwa": "Cmentarna/Dobrzyńska"
+            },
+            {
+                "kod": "B10071",
+                "nazwa": "Cmentarna/Gniewkowska"
+            },
+            {
+                "kod": "B10069",
+                "nazwa": "Cmentarna/Glinki"
             },
             {
                 "kod": "B10095",
@@ -10324,24 +10527,8 @@
                 "nazwa": "Wyzwolenia/Styki"
             },
             {
-                "kod": "B08001",
-                "nazwa": "Wyzwolenia/Swobodna"
-            },
-            {
-                "kod": "B08006",
-                "nazwa": "Niepodległości"
-            },
-            {
-                "kod": "B08108",
-                "nazwa": "Andersa/Wolna"
-            },
-            {
-                "kod": "B08105",
-                "nazwa": "Kasztelańska/Andersa"
-            },
-            {
-                "kod": "B07066",
-                "nazwa": "Rondo Buxakowskiego"
+                "kod": "B07038",
+                "nazwa": "Fordon/Rynek"
             },
             {
                 "kod": "B07036",
@@ -10486,24 +10673,8 @@
                 "nazwa": "Fordońska/Wiadukt"
             },
             {
-                "kod": "B07065",
-                "nazwa": "Rondo Buxakowskiego"
-            },
-            {
-                "kod": "B08052",
-                "nazwa": "Andersa/Kasztelańska"
-            },
-            {
-                "kod": "B08109",
-                "nazwa": "Andersa/Wolna"
-            },
-            {
-                "kod": "B08069",
-                "nazwa": "Niepodległości"
-            },
-            {
-                "kod": "B08002",
-                "nazwa": "Wyzwolenia/Swobodna"
+                "kod": "B07037",
+                "nazwa": "Fordon/Rynek"
             },
             {
                 "kod": "B07039",
@@ -10570,20 +10741,20 @@
                 "nazwa": "Wyzwolenia/Derdowskiego"
             },
             {
-                "kod": "B08006",
+                "kod": "B08069",
                 "nazwa": "Niepodległości"
             },
             {
-                "kod": "B08108",
-                "nazwa": "Andersa/Wolna"
+                "kod": "B08002",
+                "nazwa": "Wyzwolenia/Swobodna"
             },
             {
-                "kod": "B08105",
-                "nazwa": "Kasztelańska/Andersa"
+                "kod": "B07040",
+                "nazwa": "Wyzwolenia/Styki"
             },
             {
-                "kod": "B07066",
-                "nazwa": "Rondo Buxakowskiego"
+                "kod": "B07038",
+                "nazwa": "Fordon/Rynek"
             },
             {
                 "kod": "B07036",
@@ -10748,16 +10919,16 @@
                 "nazwa": "Fordońska/Wiadukt"
             },
             {
-                "kod": "B07065",
-                "nazwa": "Rondo Buxakowskiego"
+                "kod": "B07037",
+                "nazwa": "Fordon/Rynek"
             },
             {
-                "kod": "B08052",
-                "nazwa": "Andersa/Kasztelańska"
+                "kod": "B07039",
+                "nazwa": "Wyzwolenia/Styki"
             },
             {
-                "kod": "B08109",
-                "nazwa": "Andersa/Wolna"
+                "kod": "B08001",
+                "nazwa": "Wyzwolenia/Swobodna"
             },
             {
                 "kod": "B08005",
@@ -11068,6 +11239,60 @@
         ]
     },
     "84": {
+        "Kapuściska": [
+            {
+                "kod": "B11090",
+                "nazwa": "Glinki/Polon"
+            },
+            {
+                "kod": "B11051",
+                "nazwa": "Park Przemysłowy/Paciorkiewicza"
+            },
+            {
+                "kod": "B11053",
+                "nazwa": "Park Przemysłowy/Raczkowskiego"
+            },
+            {
+                "kod": "B11091",
+                "nazwa": "Park Przemysłowy/Biurowiec"
+            },
+            {
+                "kod": "B11093",
+                "nazwa": "Park Przemysłowy/Frankego"
+            },
+            {
+                "kod": "B11095",
+                "nazwa": "Park Przemysłowy/Falkowskiego"
+            },
+            {
+                "kod": "B11059",
+                "nazwa": "Park Przemysłowy/Petersona"
+            },
+            {
+                "kod": "B11098",
+                "nazwa": "Park Przemysłowy/Michałowskiego"
+            },
+            {
+                "kod": "B11096",
+                "nazwa": "Park Przemysłowy/Trzecia"
+            },
+            {
+                "kod": "B11072",
+                "nazwa": "Wojska Polskiego/Petersona"
+            },
+            {
+                "kod": "B11070",
+                "nazwa": "Wojska Polskiego/Dziatkiewicza"
+            },
+            {
+                "kod": "B11068",
+                "nazwa": "Wojska Polskiego/Hechlińskiego"
+            },
+            {
+                "kod": "B11083",
+                "nazwa": "Kapuściska"
+            }
+        ],
         "Glinki": [
             {
                 "kod": "B11036",
@@ -11136,60 +11361,6 @@
             {
                 "kod": "B11079",
                 "nazwa": "Glinki"
-            }
-        ],
-        "Kapuściska": [
-            {
-                "kod": "B11090",
-                "nazwa": "Glinki/Polon"
-            },
-            {
-                "kod": "B11051",
-                "nazwa": "Park Przemysłowy/Paciorkiewicza"
-            },
-            {
-                "kod": "B11053",
-                "nazwa": "Park Przemysłowy/Raczkowskiego"
-            },
-            {
-                "kod": "B11091",
-                "nazwa": "Park Przemysłowy/Biurowiec"
-            },
-            {
-                "kod": "B11093",
-                "nazwa": "Park Przemysłowy/Frankego"
-            },
-            {
-                "kod": "B11095",
-                "nazwa": "Park Przemysłowy/Falkowskiego"
-            },
-            {
-                "kod": "B11059",
-                "nazwa": "Park Przemysłowy/Petersona"
-            },
-            {
-                "kod": "B11098",
-                "nazwa": "Park Przemysłowy/Michałowskiego"
-            },
-            {
-                "kod": "B11096",
-                "nazwa": "Park Przemysłowy/Trzecia"
-            },
-            {
-                "kod": "B11072",
-                "nazwa": "Wojska Polskiego/Petersona"
-            },
-            {
-                "kod": "B11070",
-                "nazwa": "Wojska Polskiego/Dziatkiewicza"
-            },
-            {
-                "kod": "B11068",
-                "nazwa": "Wojska Polskiego/Hechlińskiego"
-            },
-            {
-                "kod": "B11083",
-                "nazwa": "Kapuściska"
             }
         ]
     },
@@ -11454,28 +11625,20 @@
                 "nazwa": "Brzozowa/Bielicka"
             },
             {
-                "kod": "B09049",
-                "nazwa": "Inowrocławska/Zajezdnia"
+                "kod": "B09036",
+                "nazwa": "Solskiego/Bielicka"
             },
             {
-                "kod": "B09045",
-                "nazwa": "Inowrocławska/Skorupki"
-            },
-            {
-                "kod": "B09040",
+                "kod": "B09041",
                 "nazwa": "Skorupki/Czackiego"
             },
             {
-                "kod": "B09034",
-                "nazwa": "Solskiego/Kossaka"
+                "kod": "B99199",
+                "nazwa": "Skorupki"
             },
             {
-                "kod": "B09005",
-                "nazwa": "Szubińska/Piękna"
-            },
-            {
-                "kod": "B09008",
-                "nazwa": "Szubińska/Gnieźnieńska"
+                "kod": "B09043",
+                "nazwa": "Żwirki i Wigury/Jaskółcza"
             },
             {
                 "kod": "B09056",
@@ -11496,31 +11659,23 @@
                 "nazwa": "Szubińska/Żwirki i Wigury"
             },
             {
-                "kod": "B09009",
-                "nazwa": "Szubińska/Gnieźnieńska"
+                "kod": "B09042",
+                "nazwa": "Żwirki i Wigury/Jaskółcza"
             },
             {
-                "kod": "B09007",
-                "nazwa": "Piękna/Szubińska"
+                "kod": "B09047",
+                "nazwa": "Skorupki"
             },
             {
-                "kod": "B09035",
-                "nazwa": "Solskiego/Kossaka"
-            },
-            {
-                "kod": "B09041",
+                "kod": "B09040",
                 "nazwa": "Skorupki/Czackiego"
             },
             {
-                "kod": "B09044",
-                "nazwa": "Inowrocławska/Skorupki"
+                "kod": "B99198",
+                "nazwa": "Solskiego/Bielicka"
             },
             {
-                "kod": "B09048",
-                "nazwa": "Inowrocławska/Zajezdnia"
-            },
-            {
-                "kod": "B09050",
+                "kod": "B99197",
                 "nazwa": "Brzozowa/Bielicka"
             },
             {
@@ -11830,6 +11985,10 @@
                 "nazwa": "Nakielska/Wrzesińska"
             },
             {
+                "kod": "B06042",
+                "nazwa": "Nakielska/Słoneczna"
+            },
+            {
                 "kod": "B06040",
                 "nazwa": "Wilczak"
             },
@@ -11992,206 +12151,6 @@
                 "nazwa": "Wilczak"
             },
             {
-                "kod": "B06014",
-                "nazwa": "Nakielska/Wrzesińska"
-            },
-            {
-                "kod": "B06010",
-                "nazwa": "Nakielska/Stawowa"
-            },
-            {
-                "kod": "B06003",
-                "nazwa": "Rondo Grunwaldzkie"
-            },
-            {
-                "kod": "B02058",
-                "nazwa": "Garbary"
-            }
-        ],
-        "Łochowice (z: Garbary)": [
-            {
-                "kod": "B02058",
-                "nazwa": "Garbary"
-            },
-            {
-                "kod": "B06001",
-                "nazwa": "Rondo Grunwaldzkie"
-            },
-            {
-                "kod": "B06009",
-                "nazwa": "Nakielska/Stawowa"
-            },
-            {
-                "kod": "B06013",
-                "nazwa": "Nakielska/Wrzesińska"
-            },
-            {
-                "kod": "B06042",
-                "nazwa": "Nakielska/Słoneczna"
-            },
-            {
-                "kod": "B06040",
-                "nazwa": "Wilczak"
-            },
-            {
-                "kod": "B06019",
-                "nazwa": "Nakielska/Widok"
-            },
-            {
-                "kod": "B06021",
-                "nazwa": "Nakielska/Pijarów"
-            },
-            {
-                "kod": "B06023",
-                "nazwa": "Nakielska/Wiśniowa"
-            },
-            {
-                "kod": "B06025",
-                "nazwa": "Nakielska/Żywiecka"
-            },
-            {
-                "kod": "B06028",
-                "nazwa": "Nakielska/Tarnowska"
-            },
-            {
-                "kod": "B06030",
-                "nazwa": "Nakielska/Notecka"
-            },
-            {
-                "kod": "B06032",
-                "nazwa": "Nakielska/Lisia"
-            },
-            {
-                "kod": "B06034",
-                "nazwa": "Łochowska"
-            },
-            {
-                "kod": "B06036",
-                "nazwa": "Belma"
-            },
-            {
-                "kod": "B06035",
-                "nazwa": "Łochowska"
-            },
-            {
-                "kod": "B13026",
-                "nazwa": "Lisi Ogon/Bydgoska/Spokojna 1"
-            },
-            {
-                "kod": "B13201",
-                "nazwa": "Lisi Ogon/Potulicka/Szlachecka"
-            },
-            {
-                "kod": "B13203",
-                "nazwa": "Lisi Ogon/Potulicka 32/Hubertusa"
-            },
-            {
-                "kod": "B13205",
-                "nazwa": "Łochowo/Szosa Bydgoska/Kasztanowa"
-            },
-            {
-                "kod": "B13207",
-                "nazwa": "Łochowo/Szosa Bydgoska/Grabowa"
-            },
-            {
-                "kod": "B13209",
-                "nazwa": "Łochowo/Szosa Nakielska/Czereśniowa"
-            },
-            {
-                "kod": "B13211",
-                "nazwa": "Łochowo/Nakielska 34/Cmentarz"
-            },
-            {
-                "kod": "B13213",
-                "nazwa": "Łochowice/Nakielska/Kanałowa"
-            },
-            {
-                "kod": "B13215",
-                "nazwa": "Łochowice/Nakielska/Zajęcza/Pętla"
-            }
-        ],
-        "Garbary (z: Łochowice)": [
-            {
-                "kod": "B13214",
-                "nazwa": "Łochowice/Nakielska/Kurkowa Sklep"
-            },
-            {
-                "kod": "B13212",
-                "nazwa": "Łochowo/Nakielska 33"
-            },
-            {
-                "kod": "B13210",
-                "nazwa": "Łochowo/Szosa Nakielska/Topolowa"
-            },
-            {
-                "kod": "B13208",
-                "nazwa": "Łochowo/Wierzbowa"
-            },
-            {
-                "kod": "B13206",
-                "nazwa": "Łochowo/Szosa Bydgoska/Kwiatowa"
-            },
-            {
-                "kod": "B13204",
-                "nazwa": "Lisi Ogon/Potulicka/Wyczynowa"
-            },
-            {
-                "kod": "B13202",
-                "nazwa": "Lisi Ogon/Potulicka/Dworska"
-            },
-            {
-                "kod": "B13200",
-                "nazwa": "Lisi Ogon/Bydgoska 10-12"
-            },
-            {
-                "kod": "B06034",
-                "nazwa": "Łochowska"
-            },
-            {
-                "kod": "B06036",
-                "nazwa": "Belma"
-            },
-            {
-                "kod": "B06035",
-                "nazwa": "Łochowska"
-            },
-            {
-                "kod": "B06033",
-                "nazwa": "Nakielska/Lisia"
-            },
-            {
-                "kod": "B06031",
-                "nazwa": "Nakielska/Notecka"
-            },
-            {
-                "kod": "B06029",
-                "nazwa": "Nakielska/Tarnowska"
-            },
-            {
-                "kod": "B06027",
-                "nazwa": "Nakielska/Iglasta"
-            },
-            {
-                "kod": "B06026",
-                "nazwa": "Nakielska/Żywiecka"
-            },
-            {
-                "kod": "B06024",
-                "nazwa": "Nakielska/Wiśniowa"
-            },
-            {
-                "kod": "B06022",
-                "nazwa": "Nakielska/Pijarów"
-            },
-            {
-                "kod": "B06020",
-                "nazwa": "Nakielska/Widok"
-            },
-            {
-                "kod": "B06041",
-                "nazwa": "Wilczak"
-            },
-            {
                 "kod": "B06043",
                 "nazwa": "Nakielska/Słoneczna"
             },
@@ -12215,166 +12174,6 @@
     },
     "91": {
         "Brzoza": [
-            {
-                "kod": "B09019",
-                "nazwa": "Błonie"
-            },
-            {
-                "kod": "B13027",
-                "nazwa": "Białe Błota/Chlebowa"
-            },
-            {
-                "kod": "B13029",
-                "nazwa": "Białe Błota/Czerska"
-            },
-            {
-                "kod": "B13031",
-                "nazwa": "Białe Błota/Modra"
-            },
-            {
-                "kod": "B13033",
-                "nazwa": "Białe Błota/Kruszyńska"
-            },
-            {
-                "kod": "B13035",
-                "nazwa": "Ciele/Pogodna"
-            },
-            {
-                "kod": "B13037",
-                "nazwa": "Ciele/Makowa"
-            },
-            {
-                "kod": "B13039",
-                "nazwa": "Ciele/Ogrody"
-            },
-            {
-                "kod": "B13192",
-                "nazwa": "Ciele/Myśliwska"
-            },
-            {
-                "kod": "B13040",
-                "nazwa": "Ciele/Kościelna"
-            },
-            {
-                "kod": "B13101",
-                "nazwa": "Ciele/Źródlana"
-            },
-            {
-                "kod": "B13301",
-                "nazwa": "Zielonka/Bocianowo"
-            },
-            {
-                "kod": "B13043",
-                "nazwa": "Zielonka/Orzechowa"
-            },
-            {
-                "kod": "B13045",
-                "nazwa": "Przyłęki/Biznesowa"
-            },
-            {
-                "kod": "B13047",
-                "nazwa": "Przyłęki/Młyńska"
-            },
-            {
-                "kod": "B13048",
-                "nazwa": "Przyłęki/Kościół"
-            },
-            {
-                "kod": "B13050",
-                "nazwa": "Przyłęki/Cicha"
-            },
-            {
-                "kod": "B13052",
-                "nazwa": "Przyłęki/Wodna"
-            },
-            {
-                "kod": "B13310",
-                "nazwa": "Brzoza II"
-            },
-            {
-                "kod": "B13309",
-                "nazwa": "Brzoza/Okrężna"
-            }
-        ],
-        "Błonie": [
-            {
-                "kod": "B13310",
-                "nazwa": "Brzoza II"
-            },
-            {
-                "kod": "B13053",
-                "nazwa": "Przyłęki/Wodna"
-            },
-            {
-                "kod": "B13051",
-                "nazwa": "Przyłęki/Cicha"
-            },
-            {
-                "kod": "B13049",
-                "nazwa": "Przyłęki/Kościół"
-            },
-            {
-                "kod": "B13047",
-                "nazwa": "Przyłęki/Młyńska"
-            },
-            {
-                "kod": "B13046",
-                "nazwa": "Przyłęki/Biznesowa"
-            },
-            {
-                "kod": "B13044",
-                "nazwa": "Zielonka/Orzechowa"
-            },
-            {
-                "kod": "B13301",
-                "nazwa": "Zielonka/Bocianowo"
-            },
-            {
-                "kod": "B13102",
-                "nazwa": "Ciele/Źródlana"
-            },
-            {
-                "kod": "B13193",
-                "nazwa": "Ciele/Myśliwska"
-            },
-            {
-                "kod": "B13293",
-                "nazwa": "Ciele/Gęsia"
-            },
-            {
-                "kod": "B13124",
-                "nazwa": "Ciele/Ogrody (Świetlica)"
-            },
-            {
-                "kod": "B13038",
-                "nazwa": "Ciele/Makowa"
-            },
-            {
-                "kod": "B13036",
-                "nazwa": "Ciele/Pogodna"
-            },
-            {
-                "kod": "B13034",
-                "nazwa": "Białe Błota/Kruszyńska"
-            },
-            {
-                "kod": "B13032",
-                "nazwa": "Białe Błota/Modra"
-            },
-            {
-                "kod": "B13030",
-                "nazwa": "Białe Błota/Czekoladowa"
-            },
-            {
-                "kod": "B13028",
-                "nazwa": "Białe Błota/Chlebowa"
-            },
-            {
-                "kod": "B09019",
-                "nazwa": "Błonie"
-            }
-        ],
-        "Brzoza (z: Błonie)": [
             {
                 "kod": "B09019",
                 "nazwa": "Błonie"
@@ -12464,7 +12263,7 @@
                 "nazwa": "Brzoza/Okrężna"
             }
         ],
-        "Błonie (z: Brzoza II)": [
+        "Błonie": [
             {
                 "kod": "B13310",
                 "nazwa": "Brzoza II"
@@ -12864,10 +12663,6 @@
                 "nazwa": "Jarużyn/Nowowiejska"
             },
             {
-                "kod": "B13146",
-                "nazwa": "Strzelce Górne/Jaworowa"
-            },
-            {
                 "kod": "B13305",
                 "nazwa": "Wilcze/Sopocka"
             },
@@ -12880,10 +12675,6 @@
             {
                 "kod": "B13306",
                 "nazwa": "Wilcze/Sopocka"
-            },
-            {
-                "kod": "B13147",
-                "nazwa": "Strzelce Górne/Jaworowa"
             },
             {
                 "kod": "B13145",
@@ -13447,16 +13238,6 @@
                 "kod": "B08070",
                 "nazwa": "Tatrzańskie"
             }
-        ],
-        "Tatrzańskie (z: Przylesie)": [
-            {
-                "kod": "B08094",
-                "nazwa": "Przylesie"
-            },
-            {
-                "kod": "B08070",
-                "nazwa": "Tatrzańskie"
-            }
         ]
     },
     "96": {
@@ -13559,72 +13340,6 @@
             }
         ],
         "Błonie": [
-            {
-                "kod": "B13047",
-                "nazwa": "Przyłęki/Młyńska"
-            },
-            {
-                "kod": "B13242",
-                "nazwa": "Zielonka/Koperkowa"
-            },
-            {
-                "kod": "B13240",
-                "nazwa": "Zielonka/Orzechowa"
-            },
-            {
-                "kod": "B13238",
-                "nazwa": "Zielonka/Jodłowa"
-            },
-            {
-                "kod": "B13236",
-                "nazwa": "Zielonka/Stokrotki Polnej"
-            },
-            {
-                "kod": "B13234",
-                "nazwa": "Zielonka/Biedronki"
-            },
-            {
-                "kod": "B13232",
-                "nazwa": "Zielonka/Kielecka"
-            },
-            {
-                "kod": "B13301",
-                "nazwa": "Zielonka/Bocianowo"
-            },
-            {
-                "kod": "B13303",
-                "nazwa": "Zielonka/Żołędziowa"
-            },
-            {
-                "kod": "B13304",
-                "nazwa": "Prądki"
-            },
-            {
-                "kod": "B13302",
-                "nazwa": "Zielonka/Żołędziowa"
-            },
-            {
-                "kod": "B13042",
-                "nazwa": "Zielonka/Bocianowo"
-            },
-            {
-                "kod": "B13102",
-                "nazwa": "Ciele/Źródlana"
-            },
-            {
-                "kod": "B13133",
-                "nazwa": "al. Żołnierzy Wyklętych/Ciele"
-            },
-            {
-                "kod": "B13134",
-                "nazwa": "Trzciniec/Sarnia"
-            },
-            {
-                "kod": "B09019",
-                "nazwa": "Błonie"
-            }
-        ],
-        "Błonie (z: Przyłęki)": [
             {
                 "kod": "B13346",
                 "nazwa": "Przyłęki/Biznesowa"
@@ -14129,83 +13844,125 @@
                 "kod": "B10022",
                 "nazwa": "Plac Kościeleckich"
             }
-        ]
-    },
-    "ZaT": {
-        "Las Gdański P+R": [
+        ],
+        "Tarkowo Dolne": [
             {
-                "kod": "B03029",
-                "nazwa": "Rondo Jagiellonów"
+                "kod": "B10022",
+                "nazwa": "Plac Kościeleckich"
             },
             {
-                "kod": "B03023",
-                "nazwa": "Plac Praw Kobiet"
+                "kod": "B10014",
+                "nazwa": "Rondo Kujawskie"
             },
             {
-                "kod": "B03021",
-                "nazwa": "Plac Wolności"
+                "kod": "B10006",
+                "nazwa": "Rondo Inowrocławskie"
             },
             {
-                "kod": "B03019",
-                "nazwa": "Gdańska/Cieszkowskiego"
+                "kod": "B10008",
+                "nazwa": "Jana Pawła II/Ziemska"
             },
             {
-                "kod": "B03044",
-                "nazwa": "Gdańska/Chodkiewicza"
+                "kod": "B10010",
+                "nazwa": "Jana Pawła II/Wąbrzeska"
             },
             {
-                "kod": "B01045",
-                "nazwa": "Gdańska/Artyleryjska"
+                "kod": "B13105",
+                "nazwa": "Stryszek"
             },
             {
-                "kod": "B01037",
-                "nazwa": "Gdańska/Czerkaska"
+                "kod": "B13107",
+                "nazwa": "Brzoza"
             },
             {
-                "kod": "B99049",
-                "nazwa": "Stadion Zawisza"
+                "kod": "B13109",
+                "nazwa": "Chmielniki I"
             },
             {
-                "kod": "B01019",
-                "nazwa": "Las Gdański P+R"
+                "kod": "B13111",
+                "nazwa": "Chmielniki/Plaża"
+            },
+            {
+                "kod": "B13115",
+                "nazwa": "Prądocin"
+            },
+            {
+                "kod": "B13117",
+                "nazwa": "Januszkowo"
+            },
+            {
+                "kod": "B13119",
+                "nazwa": "Nowa Wieś Wielka"
+            },
+            {
+                "kod": "B13297",
+                "nazwa": "Tarkowo Dolne"
             }
         ],
-        "Rondo Jagiellonów": [
+        "Plac Kościeleckich (z: Tarkowo Dolne)": [
             {
-                "kod": "B01019",
-                "nazwa": "Las Gdański P+R"
+                "kod": "B13298",
+                "nazwa": "Tarkowo Dolne"
             },
             {
-                "kod": "B99050",
-                "nazwa": "Stadion Zawisza"
+                "kod": "B13120",
+                "nazwa": "Nowa Wieś Wielka"
             },
             {
-                "kod": "B01038",
-                "nazwa": "Gdańska/Powstańców Warszawy"
+                "kod": "B13118",
+                "nazwa": "Januszkowo"
             },
             {
-                "kod": "B01046",
-                "nazwa": "Gdańska/Artyleryjska"
+                "kod": "B13116",
+                "nazwa": "Prądocin"
             },
             {
-                "kod": "B03043",
-                "nazwa": "Gdańska/Chodkiewicza"
+                "kod": "B13112",
+                "nazwa": "Chmielniki/Plaża"
             },
             {
-                "kod": "B99048",
-                "nazwa": "Gdańska/Cieszkowekiego"
+                "kod": "B13110",
+                "nazwa": "Chmielniki I"
             },
             {
-                "kod": "B03022",
-                "nazwa": "Plac Wolności"
+                "kod": "B13108",
+                "nazwa": "Brzoza"
             },
             {
-                "kod": "B03024",
-                "nazwa": "Plac Praw Kobiet"
+                "kod": "B13106",
+                "nazwa": "Stryszek"
             },
             {
-                "kod": "B03029",
+                "kod": "B10011",
+                "nazwa": "Jana Pawła II/Wąbrzeska"
+            },
+            {
+                "kod": "B10009",
+                "nazwa": "Jana Pawła II/Ziemska"
+            },
+            {
+                "kod": "B10005",
+                "nazwa": "Rondo Inowrocławskie"
+            },
+            {
+                "kod": "B10013",
+                "nazwa": "Rondo Kujawskie"
+            },
+            {
+                "kod": "B10016",
+                "nazwa": "Rondo Kujawskie"
+            },
+            {
+                "kod": "B10082",
+                "nazwa": "Zbożowy Rynek"
+            },
+            {
+                "kod": "B03030",
                 "nazwa": "Rondo Jagiellonów"
+            },
+            {
+                "kod": "B10022",
+                "nazwa": "Plac Kościeleckich"
             }
         ]
     },

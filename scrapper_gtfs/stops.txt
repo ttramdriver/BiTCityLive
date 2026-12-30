@@ -13,10 +13,12 @@ stop_id,stop_name,stop_lat,stop_lon
 01014,Zamczysko - Armii Krajowej,53.163230432,18.053421534
 01015,Zamczysko - Gdańska,53.165001272,18.0469695
 01016,Zamczysko - Gdańska,53.164872596,18.047264476
-01017,Myślęcinek,53.161520508,18.039328616
 01018,Las Gdański P+R,53.150275846,18.028486217
 01019,Las Gdański P+R,53.14923847,18.027206113
-01020,Las Gdański P+R,53.150250166,18.028211861
+01022,Las Gdański P+R,53.149624185,18.025697665
+01023,Las Gdański P+R,53.149685584,18.025654541
+01024,Stadion Zawisza,53.145648068,18.02354191
+01025,Stadion Zawisza,53.145623834,18.023433677
 01026,Modrzewiowa - Gdańska,53.145444422,18.02571239
 01027,Modrzewiowa - Gdańska,53.145174849,18.02618836
 01028,Leśne,53.142200524,18.031105352
@@ -29,8 +31,12 @@ stop_id,stop_name,stop_lat,stop_lon
 01036,Powstańców Warszawy - Gdańska,53.142743789,18.019164192
 01037,Gdańska - Czerkaska,53.142898633,18.021016607
 01038,Gdańska - Powstańców Warszawy,53.14162967,18.019545325
+01039,Gdańska - Powstańców Warszawy,53.142029685,18.019795706
+01040,Gdańska - Powstańców Warszawy,53.142087872,18.019927109
 01041,Czerkaska - Sułkowskiego,53.140128187,18.026506894
 01042,Czerkaska - Sułkowskiego,53.140162771,18.026275888
+01043,Gdańska - Artyleryjska,53.138168,18.015944
+01044,Gdańska - Artyleryjska,53.138042739,18.015746273
 01045,Gdańska - Artyleryjska,53.138557,18.016582
 01046,Gdańska - Artyleryjska,53.138557,18.016417
 01047,Sułkowskiego - Kamienna,53.136719648,18.024923549
@@ -49,7 +55,8 @@ stop_id,stop_name,stop_lat,stop_lon
 01069,Gdańska - Las,53.154903126,18.032942497
 01070,Myślęcinek,53.161444379,18.039865733
 01071,Myślęcinek,53.161416637,18.039618705
-01072,Zamczysko - Armii Krajowej,53.162557476,18.055619291
+01073,Akademia Muzyczna,53.135901,18.013914
+01074,Akademia Muzyczna,53.135666,18.013335
 02001,Piaski,53.171112,17.969557
 02002,Smukalska - Błądzimska,53.167334061,17.971868809
 02003,Smukalska - Błądzimska,53.167630339,17.971653784
@@ -112,6 +119,7 @@ stop_id,stop_name,stop_lat,stop_lon
 02076,Pileckiego - Żeglarska,53.138386197,17.976364516
 02077,Artyleryjska - Zaświat,53.139255011,18.004083867
 02078,Artyleryjska - Zaświat,53.13933339,18.002177291
+02079,Plac Piastowski,53.132014827,17.999366898
 02080,Śniadeckich - Sienkiewicza,53.130515494,18.000228569
 02081,Królowej Jadwigi - Astoria,53.1307,17.993795
 02082,Saperów - Okrężna,53.155954,17.969882
@@ -122,6 +130,7 @@ stop_id,stop_name,stop_lat,stop_lon
 03005,Rondo Wielkopolskie,53.128307,18.02125
 03006,Powstańców Wielkopolskich - Lelewela,53.12937616,18.029743191
 03007,Powstańców Wielkopolskich - Lelewela,53.129354811,18.027924641
+03008,Paderewskiego,53.130191667,18.013147222
 03011,Markwarta - 3 Maja,53.126788889,18.010561111
 03012,Plac Weyssenhoffa,53.129082,18.015444
 03013,Rondo Ossolińskich,53.127056,18.016193
@@ -164,6 +173,7 @@ stop_id,stop_name,stop_lat,stop_lon
 03054,UKW,53.130853608,18.021297072
 03055,Śniadeckich - Gdańska,53.128456,18.00569
 03057,Dworzec Autobusowy,53.124433766,18.019357393
+03058,3 Maja - Markwarta,53.126508426,18.009705192
 03060,Jagiellońska / Łużycka,53.121772456,18.027896974
 03061,Jagiellońska / Łużycka,53.122091812,18.027157196
 04001,Powstańców Wielkopolskich - Wyszyńskiego,53.130222,18.038584
@@ -173,8 +183,6 @@ stop_id,stop_name,stop_lat,stop_lon
 04005,Głowackiego - Gajowa,53.131527,18.044001
 04006,Głowackiego - Bałtycka,53.131222,18.046972
 04007,Głowackiego - Bałtycka,53.131138,18.047112
-04008,Bałtycka - Głowackiego,53.130138,18.0495
-04009,Bałtycka - Głowackiego,53.129959857,18.049270424
 04011,Morska,53.12967058,18.055267236
 04012,Morska,53.129572057,18.055451966
 04013,Rondo Skrzetuskie,53.126296689,18.036711435
@@ -183,7 +191,6 @@ stop_id,stop_name,stop_lat,stop_lon
 04016,Skłodowskiej Curie - Gajowa,53.126615972,18.042268267
 04017,Skłodowskiej Curie - Bałtycka,53.126333826,18.047014752
 04018,Skłodowskiej Curie - Bałtycka,53.125981842,18.04888715
-04019,Bałtycka - Skłodowskiej Curie,53.127371355,18.048467747
 04020,Skłodowskiej Curie - Łęczycka,53.125285831,18.054344844
 04021,Skłodowskiej Curie - Łęczycka,53.12559128,18.052807647
 04022,Rondo Fordońskie,53.120948374,18.033926116
@@ -212,13 +219,6 @@ stop_id,stop_name,stop_lat,stop_lon
 04047,Wyścigowa,53.125358337,18.077007024
 04048,Wyścigowa,53.125352481,18.076900764
 04049,Fordońska - Wyścigowa,53.124689157,18.076081387
-04054,Inwalidów - Harcerska,53.128840861,18.082235764
-04055,Inwalidów - Harcerska,53.128784005,18.082253604
-04056,Inwalidów - R.O.D.-Wyczółkowskiego,53.129091308,18.077925695
-04057,Inwalidów - R.O.D.-Wyczółkowskiego,53.129308992,18.076740432
-04058,Inwalidów - R.O.D.-Makrum,53.130357836,18.069186139
-04059,Inwalidów - R.O.D.-Makrum,53.13016291,18.070199634
-04061,Dworzec Bielawy (Inwalidów),53.132368882,18.054689117
 04062,Dworzec Bielawy,53.131621028,18.052881633
 04063,Dworzec Bielawy,53.130974,18.056055
 04065,Wyszyńskiego - Powstańców Wielkopolskich,53.129320053,18.03736791
@@ -279,12 +279,8 @@ stop_id,stop_name,stop_lat,stop_lon
 05054,Kolbego - Wielorybia,53.158585,17.912306
 05055,Kolbego - Wielorybia,53.157833,17.913445
 05056,Rekinowa,53.159935499,17.908777884
-05059,Srebrna - Stalowa,53.142582,17.906445
+05058,Podmiejska - Kruszyńska,53.144306,17.914528
 05060,Srebrna - Stalowa,53.142361,17.907473
-05061,Srebrna - Spiżowa,53.143696,17.903168
-05062,Srebrna - Spiżowa,53.143749,17.900612
-05063,Spiżowa - Ołowiana,53.147305,17.905306
-05064,Niklowa,53.146942,17.899889
 05065,Flisacka - Grunwaldzka,53.136665,17.957193
 05066,Dworzec Zachód,53.136055,17.946417
 05067,Dworzec Zachód,53.136014335,17.946495742
@@ -397,6 +393,8 @@ stop_id,stop_name,stop_lat,stop_lon
 07034,Dworzec Fordon,53.145332,18.15675
 07035,Fordońska - Wiadukt,53.14699834,18.166103909
 07036,Fordońska - Wiadukt,53.146801954,18.164787166
+07037,Fordon - Rynek,53.149823678,18.173128537
+07038,Fordon - Rynek,53.149361,18.173361
 07039,Wyzwolenia - Styki,53.15257212,18.170917124
 07040,Wyzwolenia - Styki,53.152675587,18.171229469
 07042,Przemysłowa - Os. Rzemieślnicze,53.125668,18.1005
@@ -496,7 +494,6 @@ stop_id,stop_name,stop_lat,stop_lon
 08084,Kaliskiego  - Akademicka,53.14712893,18.129787367
 08085,Akademicka - Rejewskiego,53.142221585,18.109337545
 08086,Akademicka - Rejewskiego,53.14225446,18.109303954
-08087,Akademicka - Rejewskiego,53.142317637,18.108906858
 08088,Akademicka - Romanowskiej,53.144371573,18.117122204
 08089,Akademicka - Romanowskiej,53.144411152,18.117090805
 08090,Przylesie,53.146237619,18.124087384
@@ -525,6 +522,7 @@ stop_id,stop_name,stop_lat,stop_lon
 08113,Andersa - Gieryna,53.16561158,18.171260839
 08116,Łoskoń,53.173265321,18.173605425
 08117,Łoskoń,53.173274241,18.173548
+08126,Przylesie - Pętla,53.146896,18.12426
 08127,Niepodległości - Pętla - Peron 1,53.160818334,18.169553729
 08129,Niepodległości - Pętla,53.160865396,18.169602002
 08130,Łoskoń Zajezdnia,53.17574,18.172777
@@ -533,8 +531,6 @@ stop_id,stop_name,stop_lat,stop_lon
 08136,Geodetów - Wyzwolenia,53.174016707,18.164891604
 08137,Geodetów - Pienińska,53.173781282,18.169609847
 08138,Łoskoń,53.173566,18.17197
-08139,Orląt Lwowskich - Pelplińska,53.163634802,18.163034252
-08140,Orląt Lwowskich - Pelplińska,53.163765,18.163065
 08141,Wyzwolenia - Brzegowa,53.181577175,18.170681926
 08142,Wyzwolenia - Geodetów,53.174451335,18.164346181
 08143,Matki Teresy z Kalkuty - Romanowskiej,53.145680934,18.109057792
@@ -556,8 +552,6 @@ stop_id,stop_name,stop_lat,stop_lon
 08159,Pod Skarpą - Przemysła II,53.160419244,18.091865614
 08160,Pod Skarpą - Przemysła II,53.160294296,18.09193315
 08161,Zamczysko - Pętla,53.160154,18.079438
-08162,Zamczysko,53.160216,18.079537
-08163,Zamczysko,53.160275344,18.079532348
 08164,Twardzickiego - Bołtucia,53.1528326,18.1351183
 08165,Twardzickiego - Bołtucia,53.1528225,18.1340934
 09001,Plac Poznański,53.122223,17.9895
@@ -595,13 +589,11 @@ stop_id,stop_name,stop_lat,stop_lon
 09039,Solskiego - Ugory,53.114020134,18.000469339
 09040,Skorupki - Czackiego,53.110195,17.980639
 09041,Skorupki - Czackiego,53.110889,17.98175
-09044,Inowrocławska - Skorupki,53.107730556,17.979222222
-09045,Inowrocławska - Skorupki,53.107863889,17.977705556
-09046,Skorupki,53.108239802,17.976744821
+09042,Żwirki i Wigury - Jaskółcza,53.111286111,17.970925
+09043,Żwirki i Wigury - Jaskółcza,53.111777778,17.970602778
 09047,Skorupki,53.108371886,17.977487512
 09048,Inowrocławska - Zajezdnia,53.107537932,17.98458757
 09049,Inowrocławska - Zajezdnia,53.107618729,17.983035978
-09050,Brzozowa - Bielicka,53.108595285,17.99118993
 09051,Brzozowa - Bielicka,53.109365639,17.992270307
 09052,Brzozowa - Jesionowa,53.109085208,18.002537846
 09053,Brzozowa - Jesionowa,53.108934603,18.004852957
@@ -615,15 +607,8 @@ stop_id,stop_name,stop_lat,stop_lon
 09061,Wysoka - Koszarowa,53.122321773,17.975138821
 09062,Połtyna - Szubińska,53.121597,17.976529
 09063,Stawowa - XVI Pułku Ułanów Wielkopolskich,53.122044,17.970636
-09064,Ugory - Solskiego,53.114711748,17.998504673
-09065,Ugory - Nowodworska,53.117217901,17.994612714
-09066,Ugory - Nowodworska,53.117391268,17.994204859
-09067,Skorupki - Orla,53.117338505,17.990876464
-09068,Skorupki - Orla,53.117367704,17.991063186
 09069,Stroma - Orla,53.117409646,17.985326076
 09070,Stroma - Orla,53.116700625,17.985754985
-09071,Skorupki - Jordanowska,53.11563597,17.989012306
-09072,Skorupki - Jordanowska,53.115947971,17.989240702
 09073,Schulza - Szubińska,53.115093681,17.958888702
 09074,Dworzec Błonie,53.119024669,17.953376234
 09075,Schulza - Szubińska,53.115069316,17.959042219
@@ -793,6 +778,7 @@ stop_id,stop_name,stop_lat,stop_lon
 12004,Toruńska - Kazimierza Wielkiego,53.115551005,18.05707312
 12005,Toruńska - Kazimierza Wielkiego,53.115410233,18.059243692
 12006,Kazimierza Wielkiego - Toruńska,53.115071965,18.058156537
+12007,Toruńska - Zajezdnia Tramwajowa,53.116165,18.064251
 12009,Toruńska - Zajezdnia Tramwajowa,53.116049402,18.064302675
 12010,Toruńska - Zajezdnia Tramwajowa,53.115976608,18.063687738
 12015,Toruńska - Równa,53.117863,18.076944
@@ -998,8 +984,6 @@ stop_id,stop_name,stop_lat,stop_lon
 13141,Wilcze - Krakowska,53.201170763,18.114441769
 13144,Jarużyn - Nowowiejska,53.204452403,18.133085456
 13145,Jarużyn - Nowowiejska,53.205185718,18.132269297
-13146,Strzelce Górne - Jaworowa,53.207556131,18.129734716
-13147,Strzelce Górne - Jaworowa,53.207567668,18.129048382
 13148,Wilcze,53.210025,18.121583
 13152,Nekla - Lesna,53.238535368,18.085332358
 13153,Nekla - Makowa,53.2385,18.10042
@@ -1066,8 +1050,6 @@ stop_id,stop_name,stop_lat,stop_lon
 13223,Przyłęki - Promienna,53.038574393,17.959109605
 13224,Przyłęki - Siedliskowa,53.039735939,17.953319815
 13225,Przyłęki - Dymna,53.038159641,17.960978686
-13226,Kruszyn Krajeński - Jarzębinowa,53.06896,17.865236
-13227,Kruszyn Krajeński - Świerkowa,53.074192,17.8651
 13228,Kruszyn Krajeński - Kwiatowa,53.082104,17.869845
 13229,Kruszyn Krajeński - Słoneczna 24,53.083714,17.889657
 13230,Białe Błota - Konarowa,53.086312,17.899519
@@ -1154,6 +1136,12 @@ stop_id,stop_name,stop_lat,stop_lon
 13318,Karolewo - Wybudowanie,53.304089,18.097667
 13319,Karolewo - Szkoła,53.307793,18.096375
 13320,Karolewo - Szkoła,53.307722,18.096352
+13321,Stronno - Wiśniowa,53.296045,18.079592
+13322,Stronno - Wiśniowa,53.296282,18.08
+13323,Stronno - Szkoła,53.291991,18.070037
+13324,Stronno - Szkoła,53.291808,18.069286
+13325,Stronno - Dworcowa,53.291711,18.065406
+13326,Stronno - Dworcowa,53.291587,18.065642
 13327,Kamieniec,53.109533,18.219821
 13328,Kamieniec,53.109805,18.219862
 13329,Czarnowo II,53.107092,18.225072
@@ -1184,8 +1172,6 @@ stop_id,stop_name,stop_lat,stop_lon
 99050,Stadion Zawisza,53.146463864,18.024413661
 99058,Toruńska Hala,53.117685075,18.028590399
 99065,Toruńska Hala,53.117604918,18.028151639
-99165,Plac Weyssenhoffa,53.129263477,18.014965128
-99166,Rondo Ossolińskich,53.127029798,18.015826411
 99182,Jarużyn - Kolonia,53.198175,18.129694
 99183,Jarużyn - Kolonia,53.198277,18.129689
 99184,Jarużyn - Krakowska,53.192244,18.154261
@@ -1193,13 +1179,16 @@ stop_id,stop_name,stop_lat,stop_lon
 99186,Jarużyn - Starowiejska,53.198322,18.155342
 99187,Jarużyn - Sołecka,53.20052,18.137089
 99188,Jarużyn - Sołecka,53.200475,18.136958
-99189,Podmiejska - Kruszyńska,53.145194,17.914538
-99190,Podmiejska - Kruszyńska,53.145228,17.914386
-99191,Kruszyńska - Podmiejska,53.144149,17.916548
 99192,Kruszyńska - Podmiejska,53.144589,17.915328
 99193,Nowotoruńska - Prezydenta Lecha Kaczyńskiego,53.113762,18.059389
 99194,Dachtery - Nowotoruńska,53.111081,18.081914
-99200,Stalowa - Ołowiana,53.147283,17.90522
-99201,Stalowa - Ołowiana,53.14727,17.905328
+99197,Brzozowa - Bielicka,53.109275,17.992371
+99198,Solskiego - Bielicka,53.112026,17.990788
+99199,Skorupki,53.108791,17.978061
+99202,Leszczyńskiego,53.113889,17.989093
+99203,Leszczyńskiego,53.114275,17.990279
+99204,Spiżowa - Ołowiana,53.147364,17.905253
+99205,Srebrna - Spiżowa,53.143359,17.902619
+99209,Ołowiana - Stalowa,53.146467,17.910896
 99917,Chemiczna - Ogrodnictwo II,53.107275,18.074061
 99918,Kruszyn Krajeński - Zbożowa,53.064617646,17.880669622
