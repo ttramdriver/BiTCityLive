@@ -83,7 +83,8 @@ def dodaj_i_znormalizuj_trasy(pliki_trasy, prefix):
                         if kod_klucz not in PRZYSTANKI_LINIE:
                             PRZYSTANKI_LINIE[kod_klucz] = []
                         
-                        wpis = f"{linia} -> {kierunek}"
+                        kierunek_bazowy = kierunek.split(' (z:')[0].strip()
+                        wpis = f"{linia} -> {kierunek_bazowy}"
                         if wpis not in PRZYSTANKI_LINIE[kod_klucz]:
                             PRZYSTANKI_LINIE[kod_klucz].append(wpis)
 
