@@ -986,7 +986,10 @@
             backBtn.onclick = () => renderLinie(wybraneMiasto);
             content.innerHTML = '';
             
-            const kierunki = Object.keys(aktywneTrasy[linia]);
+            const kierunki = Object.keys(aktywneTrasy[linia]).filter(kier => {
+                const cel = kier.split(' (z:')[0].trim().toLowerCase();
+                return !cel.includes('zajezdni');
+            });
             kierunki.forEach(kier => {
                 const btn = document.createElement('button');
                 btn.className = 'direction-btn';
